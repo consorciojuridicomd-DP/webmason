@@ -1,0 +1,352 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Instalación Automática - Caballeros de los Andes Nro. 181</title>
+    <style>
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+        body { 
+            background: #000; 
+            color: #f4c025; 
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif; 
+            line-height: 1.6;
+            padding: 40px 20px;
+        }
+        .container { max-width: 800px; margin: 0 auto; }
+        h1 { 
+            font-size: 28px; 
+            margin-bottom: 10px;
+            text-align: center;
+            text-shadow: 0 0 15px rgba(244, 192, 37, 0.6);
+        }
+        .logo {
+            width: 100px;
+            height: 100px;
+            margin: 20px auto;
+            display: block;
+            filter: drop-shadow(0 0 25px rgba(244, 192, 37, 0.8));
+            animation: pulse 2s infinite;
+        }
+        @keyframes pulse {
+            0%, 100% { transform: scale(1); opacity: 1; }
+            50% { transform: scale(1.05); opacity: 0.9; }
+        }
+        .step { 
+            background: linear-gradient(135deg, #0a0a0a 0%, #111 100%);
+            border: 1px solid #333; 
+            border-left: 4px solid #888;
+            padding: 20px; 
+            margin: 20px 0;
+            border-radius: 0 10px 10px 0;
+            transition: all 0.3s;
+        }
+        .step.pending { border-left-color: #f4c025; }
+        .step.processing { border-left-color: #00d9ff; }
+        .step.success { border-left-color: #0f0; }
+        .step.error { border-left-color: #f00; }
+        .step-title { font-weight: bold; font-size: 16px; margin-bottom: 10px; display: flex; align-items: center; gap: 10px; }
+        .step-icon { font-size: 20px; }
+        .step-content { color: #aaa; font-size: 14px; margin-left: 30px; }
+        .button {
+            display: inline-block;
+            background: linear-gradient(135deg, #f4c025 0%, #c99b1a 100%);
+            color: #000;
+            padding: 15px 40px;
+            text-decoration: none;
+            font-weight: bold;
+            border-radius: 8px;
+            margin: 20px 10px 20px 0;
+            transition: all 0.3s;
+            border: none;
+            cursor: pointer;
+            font-size: 16px;
+            box-shadow: 0 0 20px rgba(244, 192, 37, 0.3);
+        }
+        .button:hover {
+            background: linear-gradient(135deg, #ffd740 0%, #f4c025 100%);
+            box-shadow: 0 0 30px rgba(244, 192, 37, 0.6);
+            transform: translateY(-2px);
+        }
+        .button:disabled {
+            background: #333;
+            color: #666;
+            cursor: not-allowed;
+            box-shadow: none;
+        }
+        .progress-bar {
+            width: 100%;
+            height: 8px;
+            background: #1a1a1a;
+            border-radius: 4px;
+            overflow: hidden;
+            margin: 20px 0;
+        }
+        .progress-fill {
+            height: 100%;
+            background: linear-gradient(90deg, #f4c025 0%, #00d9ff 100%);
+            width: 0%;
+            transition: width 0.5s;
+        }
+        code { 
+            background: #111; 
+            padding: 2px 8px; 
+            border-radius: 4px;
+            color: #0f0;
+            font-family: 'Courier New', monospace;
+        }
+        .credentials {
+            background: linear-gradient(135deg, #1a0a00 0%, #2a1a00 100%);
+            border: 1px solid #f4c025;
+            padding: 20px;
+            margin: 20px 0;
+            border-radius: 8px;
+        }
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            margin: 15px 0;
+        }
+        th, td {
+            padding: 12px;
+            text-align: left;
+            border: 1px solid #333;
+        }
+        th { background: #1a1a1a; color: #f4c025; }
+        .spinner {
+            display: inline-block;
+            width: 20px;
+            height: 20px;
+            border: 3px solid #333;
+            border-top-color: #00d9ff;
+            border-radius: 50%;
+            animation: spin 1s linear infinite;
+        }
+        @keyframes spin { to { transform: rotate(360deg); } }
+        .success-box {
+            background: linear-gradient(135deg, rgba(0,255,0,0.1) 0%, rgba(0,128,0,0.1) 100%);
+            border: 2px solid #0f0;
+            padding: 30px;
+            margin: 30px 0;
+            border-radius: 12px;
+            text-align: center;
+        }
+        .success-box h2 { color: #0f0; margin-bottom: 15px; }
+        .check-icon {
+            font-size: 60px;
+            color: #0f0;
+            margin-bottom: 20px;
+            text-shadow: 0 0 20px rgba(0,255,0,0.5);
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <img src="https://upload.wikimedia.org/wikipedia/commons/c/c3/Square_compasses.svg" alt="Logo Masónico" class="logo">
+        
+        <h1>🏛️ INSTALACIÓN AUTOMÁTICA</h1>
+        <p style="text-align: center; color: #888; margin-bottom: 30px;">
+            R:. L:. S:. CABALLEROS DE LOS ANDES Nro. 181
+        </p>
+
+        <div id="installButton" style="text-align: center; margin: 30px 0;">
+            <button onclick="startInstallation()" class="button" id="startBtn">
+                🔧 INICIAR INSTALACIÓN
+            </button>
+            <p style="color: #666; font-size: 12px; margin-top: 15px;">
+                Esto creará la base de datos y tablas automáticamente
+            </p>
+        </div>
+
+        <div class="progress-bar" id="progressBar" style="display: none;">
+            <div class="progress-fill" id="progressFill"></div>
+        </div>
+
+        <div id="steps"></div>
+
+        <div id="finalSection" style="display: none;">
+            <div class="success-box">
+                <div class="check-icon">✅</div>
+                <h2>¡INSTALACIÓN COMPLETADA!</h2>
+                <p style="color: #aaa; margin-bottom: 20px;">
+                    El sistema está listo para usarse
+                </p>
+                
+                <div class="credentials">
+                    <h3 style="color: #f4c025; margin-bottom: 15px;">🔐 CREDENCIALES DE ACCESO</h3>
+                    <table>
+                        <tr>
+                            <th>Email</th>
+                            <th>Contraseña</th>
+                            <th>Grado</th>
+                        </tr>
+                        <tr>
+                            <td><code>admin@logia181.com</code></td>
+                            <td><code>Admin123!</code></td>
+                            <td>Maestro</td>
+                        </tr>
+                        <tr>
+                            <td><code>roberto@logia181.com</code></td>
+                            <td><code>Admin123!</code></td>
+                            <td>Compañero</td>
+                        </tr>
+                        <tr>
+                            <td><code>miguel@logia181.com</code></td>
+                            <td><code>Admin123!</code></td>
+                            <td>Aprendiz</td>
+                        </tr>
+                    </table>
+                </div>
+
+                <a href="auth/login.php" class="button">🔐 IR AL LOGIN</a>
+            </div>
+        </div>
+    </div>
+
+    <script>
+        let currentStep = 0;
+        const totalSteps = 5;
+
+        function addStep(title, status = 'pending', content = '') {
+            const stepsDiv = document.getElementById('steps');
+            const icons = {
+                'pending': '⏳',
+                'processing': '<div class="spinner"></div>',
+                'success': '✅',
+                'error': '❌'
+            };
+            
+            const step = document.createElement('div');
+            step.className = `step ${status}`;
+            step.id = `step-${currentStep}`;
+            step.innerHTML = `
+                <div class="step-title">
+                    <span class="step-icon">${icons[status]}</span>
+                    ${title}
+                </div>
+                ${content ? `<div class="step-content">${content}</div>` : ''}
+            `;
+            stepsDiv.appendChild(step);
+            currentStep++;
+        }
+
+        function updateStep(index, status, content = '') {
+            const step = document.getElementById(`step-${index}`);
+            if (step) {
+                step.className = `step ${status}`;
+                const icons = {
+                    'pending': '⏳',
+                    'processing': '<div class="spinner"></div>',
+                    'success': '✅',
+                    'error': '❌'
+                };
+                step.querySelector('.step-icon').innerHTML = icons[status];
+                if (content) {
+                    let stepContent = step.querySelector('.step-content');
+                    if (!stepContent) {
+                        stepContent = document.createElement('div');
+                        stepContent.className = 'step-content';
+                        step.appendChild(stepContent);
+                    }
+                    stepContent.innerHTML = content;
+                }
+            }
+        }
+
+        function updateProgress(percent) {
+            document.getElementById('progressFill').style.width = percent + '%';
+        }
+
+        async function startInstallation() {
+            document.getElementById('startBtn').disabled = true;
+            document.getElementById('progressBar').style.display = 'block';
+            
+            try {
+                // Step 1: Conectar a MySQL
+                addStep('Conectando a MySQL...', 'processing');
+                updateProgress(10);
+                
+                let response = await fetch('install.php?action=connect');
+                let result = await response.json();
+                
+                if (result.success) {
+                    updateStep(0, 'success', result.message);
+                } else {
+                    updateStep(0, 'error', result.message);
+                    throw new Error(result.message);
+                }
+                
+                updateProgress(20);
+
+                // Step 2: Crear base de datos
+                addStep('Creando base de datos...', 'processing');
+                updateProgress(30);
+                
+                response = await fetch('install.php?action=create_db');
+                result = await response.json();
+                
+                if (result.success) {
+                    updateStep(1, 'success', result.message);
+                } else {
+                    updateStep(1, 'error', result.message);
+                }
+                
+                updateProgress(40);
+
+                // Step 3: Crear tablas
+                addStep('Creando tablas...', 'processing');
+                updateProgress(50);
+                
+                response = await fetch('install.php?action=create_tables');
+                result = await response.json();
+                
+                if (result.success) {
+                    updateStep(2, 'success', 'Tablas creadas: ' + result.tables.join(', '));
+                } else {
+                    updateStep(2, 'error', result.message);
+                }
+                
+                updateProgress(60);
+
+                // Step 4: Insertar datos de ejemplo
+                addStep('Insertando datos de ejemplo...', 'processing');
+                updateProgress(70);
+                
+                response = await fetch('install.php?action=insert_data');
+                result = await response.json();
+                
+                if (result.success) {
+                    updateStep(3, 'success', result.count + ' miembros insertados');
+                } else {
+                    updateStep(3, 'error', result.message);
+                }
+                
+                updateProgress(80);
+
+                // Step 5: Verificar instalación
+                addStep('Verificando instalación...', 'processing');
+                updateProgress(90);
+                
+                response = await fetch('install.php?action=verify');
+                result = await response.json();
+                
+                if (result.success) {
+                    updateStep(4, 'success', result.message);
+                } else {
+                    updateStep(4, 'error', result.message);
+                }
+                
+                updateProgress(100);
+
+                // Mostrar sección final
+                document.getElementById('finalSection').style.display = 'block';
+                document.getElementById('installButton').style.display = 'none';
+
+            } catch (error) {
+                alert('Error durante la instalación: ' + error.message);
+                document.getElementById('startBtn').disabled = false;
+            }
+        }
+    </script>
+</body>
+</html>

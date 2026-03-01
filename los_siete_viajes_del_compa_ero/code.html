@@ -1,0 +1,289 @@
+<!DOCTYPE html>
+
+<html class="dark" lang="es"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;700;900&amp;family=Manrope:wght@200;400;600;800&amp;family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    colors: {
+                        "primary": "#f4c025",
+                        "background-light": "#121212",
+                        "background-dark": "#000000",
+                    },
+                    fontFamily: {
+                        "display": ["Manrope", "sans-serif"],
+                        "serif-title": ["Cinzel", "serif"]
+                    },
+                    borderRadius: {
+                        "DEFAULT": "0.125rem",
+                        "lg": "0.25rem",
+                        "xl": "0.5rem",
+                        "full": "0.75rem"
+                    },
+                },
+            },
+        }
+    </script>
+<style>
+        .glass-card {
+            background: rgba(244, 192, 37, 0.03);
+            backdrop-filter: blur(12px);
+            border: 1px solid rgba(244, 192, 37, 0.2);
+            transition: all 0.3s ease;
+        }
+        .glass-card:hover {
+            border-color: #f4c025;
+            box-shadow: 0 0 20px rgba(244, 192, 37, 0.15);
+        }
+        .gold-glow {
+            text-shadow: 0 0 10px rgba(244, 192, 37, 0.5);
+        }
+        .neon-border {
+            box-shadow: 0 0 5px rgba(244, 192, 37, 0.3), inset 0 0 5px rgba(244, 192, 37, 0.3);
+        }
+    </style>
+</head>
+<body class="bg-background-dark text-slate-100 font-display selection:bg-primary selection:text-black">
+<div class="relative flex min-h-screen w-full flex-col overflow-x-hidden">
+<!-- Main Container -->
+<div class="layout-container flex h-full grow flex-col">
+<!-- Navigation -->
+<header class="flex items-center justify-between border-b border-primary/20 px-6 py-4 md:px-20 lg:px-40 bg-black/50 backdrop-blur-md sticky top-0 z-50">
+<div class="flex items-center gap-4 text-primary">
+<div class="size-10 flex items-center justify-center">
+<img class="w-full h-full object-contain filter drop-shadow-[0_0_5px_rgba(244,192,37,0.8)]" data-alt="Logotipo sagrado Caballero de los Andes" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBcft7Ntt-ESiN-TZn9YI7OP1LS9jrOsRyM3rUmVZLeFJh53DoZ2EVNCLsBT8Hx-ZBCVzUiddj82E0O6yU2XkMGGVRiC8_3OU2PFsqfCt6UTU_H10u2o3jXE8IsaIjZ2Uh1m5RjLM78n6384e4cBQnk5qs-iAqPMV_4bKTDaN2IobDmUcRG6n2KgmJXFikeo7L6MGKpI1Tuada-iXF0Pqof7wKu5iWIm4-mMiSm0Fk_7cfnLHyR6mK2tjN7o-5Yuq1QFwO7eyXojMo"/>
+</div>
+<h2 class="font-serif-title text-lg font-bold tracking-widest uppercase hidden sm:block">Caballero de los Andes</h2>
+</div>
+<div class="flex items-center gap-4 md:gap-10">
+<nav class="hidden md:flex items-center gap-8">
+<a class="text-slate-300 hover:text-primary text-sm font-medium transition-colors uppercase tracking-widest" href="#">Inicio</a>
+<a class="text-slate-300 hover:text-primary text-sm font-medium transition-colors uppercase tracking-widest" href="#">Grados</a>
+<a class="text-primary text-sm font-bold transition-colors uppercase tracking-widest border-b-2 border-primary" href="#">Viajes</a>
+<a class="text-slate-300 hover:text-primary text-sm font-medium transition-colors uppercase tracking-widest" href="#">Contacto</a>
+</nav>
+<button class="flex items-center justify-center rounded-lg h-10 w-10 bg-primary/10 border border-primary/30 text-primary hover:bg-primary hover:text-black transition-all">
+<span class="material-symbols-outlined">menu</span>
+</button>
+</div>
+</header>
+<!-- Hero Section -->
+<main class="flex flex-col flex-1 px-6 md:px-20 lg:px-40 py-12">
+<div class="flex flex-col items-center text-center gap-6 mb-16">
+<div class="inline-block px-4 py-1 rounded-full border border-primary/40 bg-primary/5 text-primary text-xs font-bold tracking-[0.3em] uppercase mb-2">
+                    Grado de Compañero
+                </div>
+<h1 class="font-serif-title text-4xl md:text-6xl lg:text-7xl font-black text-primary gold-glow leading-tight uppercase tracking-tighter">
+                    Los Siete Viajes<br/>del Compañero
+                </h1>
+<p class="text-slate-400 text-lg md:text-xl font-light max-w-2xl italic">
+                    "La Senda de la Instrucción y el Trabajo a través de la Geometría Sagrada"
+                </p>
+<div class="w-24 h-[1px] bg-gradient-to-r from-transparent via-primary to-transparent mt-4"></div>
+</div>
+<!-- Timeline/Journey Grid -->
+<div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6 mb-20">
+<!-- Journey 1 -->
+<div class="glass-card p-8 rounded-xl flex flex-col gap-4 group">
+<div class="flex justify-between items-start">
+<span class="font-serif-title text-primary/40 text-4xl font-bold">I</span>
+<span class="material-symbols-outlined text-primary text-3xl">visibility</span>
+</div>
+<div>
+<h3 class="font-serif-title text-xl text-primary font-bold mb-2">Los Sentidos</h3>
+<p class="text-slate-400 text-sm leading-relaxed mb-4">Dominio de la percepción física: Vista, Oído, Olfato, Gusto y Tacto como puertas al mundo manifestado.</p>
+<div class="flex flex-col gap-2 pt-4 border-t border-primary/10">
+<span class="text-[10px] uppercase tracking-widest text-primary/60 font-bold">Herramientas Sagradas</span>
+<p class="text-slate-100 text-sm font-medium">El Mazo y el Cincel</p>
+</div>
+</div>
+</div>
+<!-- Journey 2 -->
+<div class="glass-card p-8 rounded-xl flex flex-col gap-4 group lg:translate-y-8">
+<div class="flex justify-between items-start">
+<span class="font-serif-title text-primary/40 text-4xl font-bold">II</span>
+<span class="material-symbols-outlined text-primary text-3xl">menu_book</span>
+</div>
+<div>
+<h3 class="font-serif-title text-xl text-primary font-bold mb-2">Las Artes Liberales</h3>
+<p class="text-slate-400 text-sm leading-relaxed mb-4">El cultivo de la inteligencia mediante el Trivium (Gramática, Retórica, Lógica) y el Quadrivium.</p>
+<div class="flex flex-col gap-2 pt-4 border-t border-primary/10">
+<span class="text-[10px] uppercase tracking-widest text-primary/60 font-bold">Herramientas Sagradas</span>
+<p class="text-slate-100 text-sm font-medium">El Compás y la Regla</p>
+</div>
+</div>
+</div>
+<!-- Journey 3 -->
+<div class="glass-card p-8 rounded-xl flex flex-col gap-4 group">
+<div class="flex justify-between items-start">
+<span class="font-serif-title text-primary/40 text-4xl font-bold">III</span>
+<span class="material-symbols-outlined text-primary text-3xl">eco</span>
+</div>
+<div>
+<h3 class="font-serif-title text-xl text-primary font-bold mb-2">La Naturaleza</h3>
+<p class="text-slate-400 text-sm leading-relaxed mb-4">Estudio de los misterios naturales y las leyes universales que rigen la creación.</p>
+<div class="flex flex-col gap-2 pt-4 border-t border-primary/10">
+<span class="text-[10px] uppercase tracking-widest text-primary/60 font-bold">Herramientas Sagradas</span>
+<p class="text-slate-100 text-sm font-medium">La Palanca</p>
+</div>
+</div>
+</div>
+<!-- Journey 4 -->
+<div class="glass-card p-8 rounded-xl flex flex-col gap-4 group lg:mt-8">
+<div class="flex justify-between items-start">
+<span class="font-serif-title text-primary/40 text-4xl font-bold">IV</span>
+<span class="material-symbols-outlined text-primary text-3xl">school</span>
+</div>
+<div>
+<h3 class="font-serif-title text-xl text-primary font-bold mb-2">Los Grandes Filósofos</h3>
+<p class="text-slate-400 text-sm leading-relaxed mb-4">Homenaje a los instructores de la humanidad que trajeron luz a través de las edades.</p>
+<div class="flex flex-col gap-2 pt-4 border-t border-primary/10">
+<span class="text-[10px] uppercase tracking-widest text-primary/60 font-bold">Herramientas Sagradas</span>
+<p class="text-slate-100 text-sm font-medium">La Escuadra</p>
+</div>
+</div>
+</div>
+<!-- Journey 5 -->
+<div class="glass-card p-8 rounded-xl flex flex-col gap-4 group lg:translate-y-8 lg:mt-8">
+<div class="flex justify-between items-start">
+<span class="font-serif-title text-primary/40 text-4xl font-bold">V</span>
+<span class="material-symbols-outlined text-primary text-3xl">construction</span>
+</div>
+<div>
+<h3 class="font-serif-title text-xl text-primary font-bold mb-2">La Glorificación del Trabajo</h3>
+<p class="text-slate-400 text-sm leading-relaxed mb-4">El trabajo como deber sagrado y medio para la perfección de la Piedra Cúbica.</p>
+<div class="flex flex-col gap-2 pt-4 border-t border-primary/10">
+<span class="text-[10px] uppercase tracking-widest text-primary/60 font-bold">Herramientas Sagradas</span>
+<p class="text-slate-100 text-sm font-medium">La Trulla (Llana)</p>
+</div>
+</div>
+</div>
+<!-- Journey 6 -->
+<div class="glass-card p-8 rounded-xl flex flex-col gap-4 group lg:mt-8">
+<div class="flex justify-between items-start">
+<span class="font-serif-title text-primary/40 text-4xl font-bold">VI</span>
+<span class="material-symbols-outlined text-primary text-3xl">self_improvement</span>
+</div>
+<div>
+<h3 class="font-serif-title text-xl text-primary font-bold mb-2">Contemplación y Silencio</h3>
+<p class="text-slate-400 text-sm leading-relaxed mb-4">El viaje interior. Sin herramientas exteriores, el Compañero busca la luz en su propio centro.</p>
+<div class="flex flex-col gap-2 pt-4 border-t border-primary/10">
+<span class="text-[10px] uppercase tracking-widest text-primary/60 font-bold">Estado Interior</span>
+<p class="text-slate-100 text-sm font-medium italic">Sin herramientas visibles</p>
+</div>
+</div>
+</div>
+</div>
+<!-- Final Journey Highlight -->
+<div class="w-full max-w-4xl mx-auto mb-20">
+<div class="relative overflow-hidden p-1 rounded-2xl bg-gradient-to-r from-primary/10 via-primary to-primary/10">
+<div class="bg-black/90 p-8 md:p-12 rounded-2xl flex flex-col items-center text-center gap-8 relative overflow-hidden">
+<!-- Decorative background element -->
+<div class="absolute -top-24 -right-24 w-64 h-64 bg-primary/10 rounded-full blur-3xl"></div>
+<div class="flex flex-col items-center">
+<span class="font-serif-title text-primary/30 text-6xl font-black mb-2 tracking-widest">VII</span>
+<h2 class="font-serif-title text-3xl md:text-5xl text-primary gold-glow font-bold uppercase tracking-widest mb-4">El Reposo y la Estrella Flamígera</h2>
+<p class="text-slate-300 max-w-xl text-lg font-light leading-relaxed">
+                                El descanso final del viaje donde la Estrella Flamígera ilumina la conciencia del Compañero, revelando el misterio de la Letra 'G'.
+                            </p>
+</div>
+<div class="relative size-32 flex items-center justify-center">
+<div class="absolute inset-0 animate-pulse border border-primary/40 rounded-full"></div>
+<div class="absolute inset-2 border border-primary/20 rounded-full"></div>
+<span class="font-serif-title text-6xl text-primary gold-glow font-black">G</span>
+</div>
+<div class="flex flex-wrap justify-center gap-8 border-t border-primary/20 pt-8 w-full">
+<div class="flex flex-col">
+<span class="text-primary text-xs uppercase tracking-widest font-bold mb-1">Geometría</span>
+<span class="text-slate-400 text-sm">Arquitectura del Universo</span>
+</div>
+<div class="flex flex-col">
+<span class="text-primary text-xs uppercase tracking-widest font-bold mb-1">Generación</span>
+<span class="text-slate-400 text-sm">Fuerza Vital Creativa</span>
+</div>
+<div class="flex flex-col">
+<span class="text-primary text-xs uppercase tracking-widest font-bold mb-1">Gnosis</span>
+<span class="text-slate-400 text-sm">Conocimiento Directo</span>
+</div>
+</div>
+</div>
+</div>
+</div>
+<!-- Additional Detail Section -->
+<div class="flex flex-col gap-10 mb-20">
+<div class="flex flex-col md:flex-row md:items-end justify-between gap-4">
+<h2 class="font-serif-title text-2xl text-slate-100 tracking-wider">Detalles de la Senda Sagrada</h2>
+<button class="bg-primary hover:bg-primary/80 text-black px-6 py-2 rounded font-bold text-xs uppercase tracking-widest transition-all">
+                        Explorar Simbolismo
+                    </button>
+</div>
+<div class="grid grid-cols-2 md:grid-cols-4 lg:grid-cols-7 gap-4">
+<div class="flex flex-col gap-3 group">
+<div class="aspect-square rounded-lg border border-primary/20 bg-primary/5 flex items-center justify-center p-4 transition-all group-hover:border-primary">
+<img class="w-full h-full object-contain opacity-60 group-hover:opacity-100 transition-opacity" data-alt="Simbolismo de los 5 sentidos masónicos" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDbeV5pqqh84dOO5O_agEqZUQv89r0RsNTMVRaZvtb9yYK6yicRfGOYJVHqTifqRnJcEvooqOEfLgf8yXp3etf5-zUcS7N6-Gz19Itw7XI74ZgJYFSQcFMUgxQxbIQ5WrrXGSEpum5yNjP3HNZX4qC3ltDocjFkzCAYfdz3_B2qAv2LbT9Rm6CUnJXzUbFh-vbJE3KgpzNxc9CdcGkL95dsTuC14TqpWjbVZbJB2eqnLLORd6BHzmGR3nDX041F_sjB8hkAPxYweN0"/>
+</div>
+<p class="text-[10px] text-center text-slate-400 uppercase tracking-widest group-hover:text-primary transition-colors">Los 5 Sentidos</p>
+</div>
+<div class="flex flex-col gap-3 group">
+<div class="aspect-square rounded-lg border border-primary/20 bg-primary/5 flex items-center justify-center p-4 transition-all group-hover:border-primary">
+<img class="w-full h-full object-contain opacity-60 group-hover:opacity-100 transition-opacity" data-alt="Representación del Trivium y Quadrivium" src="https://lh3.googleusercontent.com/aida-public/AB6AXuA3lr1kRcG0fyyA_s18VCacdiViqe_o_d8_jUUZiUAWAbNeKk6ddGWxLU2wS93sAzrwJpjS1fofNlaZT2qrd7XMiy7zeuUpRCn0JX0IQtcTIYzKXBcpT6M-BzORlpRUBwuR68i2Qhn7VE8cTFAGtYKlGns87UWKpTVmWESzVvYPo0Fay6OEX2-opfZWj3PIxwfbPwklg8VTZkCsr_LsBWARU2nNJR1qtIzGXslvjYktPHY6ACqEwOpovF4Sz7N7BycEs-EmFCTOCjg"/>
+</div>
+<p class="text-[10px] text-center text-slate-400 uppercase tracking-widest group-hover:text-primary transition-colors">Trivium y Quadrivium</p>
+</div>
+<div class="flex flex-col gap-3 group">
+<div class="aspect-square rounded-lg border border-primary/20 bg-primary/5 flex items-center justify-center p-4 transition-all group-hover:border-primary">
+<img class="w-full h-full object-contain opacity-60 group-hover:opacity-100 transition-opacity" data-alt="Simbolismo de los misterios naturales" src="https://lh3.googleusercontent.com/aida-public/AB6AXuC_j-W4eng5l8OETUO-osVKuxi9VOWDMiJXcA_fJGp0H0zRw4nUwezl94r1pm58O06VimVIP615RCn9vzPLfuXixqsbrUfHrZqVqJkqsWD13timVO8dQEB-m7doFJM1U2ruO4pCwpSZqv26fqcV3aDvsx__FuvVgCH6DytdpLkedwACwdgIc5oJgWbAuDljdVyaK09I4PMXRx7O2ktoLp6KV2mmR82fijpkTDNoaVawmvG2xStPckHyGgGZP9YbT-YtF3uWwpAi6Kk"/>
+</div>
+<p class="text-[10px] text-center text-slate-400 uppercase tracking-widest group-hover:text-primary transition-colors">Misterios Naturales</p>
+</div>
+<div class="flex flex-col gap-3 group">
+<div class="aspect-square rounded-lg border border-primary/20 bg-primary/5 flex items-center justify-center p-4 transition-all group-hover:border-primary">
+<img class="w-full h-full object-contain opacity-60 group-hover:opacity-100 transition-opacity" data-alt="Instructores de la humanidad e iluminación" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCqb1xaS1JBqyZ0VmzbPageMcvvZYJqNS0eWvUAiiDdT2df-GbpNIdDFfgC2hdgbyEz236pBxSFEZojpn6Ya0lcezGgFhVGw5z_coNXrjQAcrdd5L8VA8hUAZh5QwytNs2ehC6c-wnnkYMabU_8m8Mdnf2_jNcq2dLUIVxqPrjyaRMwiuchAOfbsKNtuh1lMpOSw6jGSF6vXHOHU5hgLxS20-2ISL1_WbLVSx3uIB2ffboy_LjDPxEQojzxdsSXE9XZSgSJE-GoF28"/>
+</div>
+<p class="text-[10px] text-center text-slate-400 uppercase tracking-widest group-hover:text-primary transition-colors">Filosofía</p>
+</div>
+<div class="flex flex-col gap-3 group">
+<div class="aspect-square rounded-lg border border-primary/20 bg-primary/5 flex items-center justify-center p-4 transition-all group-hover:border-primary">
+<img class="w-full h-full object-contain opacity-60 group-hover:opacity-100 transition-opacity" data-alt="Herramientas del trabajo sagrado masónico" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCqtVTSUptDJefimQY0hn1JxPClj2lMms3iHOhaRgw8Wszi4XrHtkGdfxY_d_hDq0fAFtzeoRzMrsEWPB2HJWdO0aKW-UZj5jZ5svDn7u7AIWKKoXAlEqe0kIPopaPtP4cAiUmWGUq0YRIYucD34eMw3rSvuEpXBLqQiN08lZZNfQlvMTQkGrQf0VdeuVqGbInbJRpBaxRRJRVVsH5QNT_xHAoGHIMDuOOAf-0dh10sPcy9bhDqXGz83NfOSJUmHAZR-11_-OyxGHU"/>
+</div>
+<p class="text-[10px] text-center text-slate-400 uppercase tracking-widest group-hover:text-primary transition-colors">Trabajo Sagrado</p>
+</div>
+<div class="flex flex-col gap-3 group">
+<div class="aspect-square rounded-lg border border-primary/20 bg-primary/5 flex items-center justify-center p-4 transition-all group-hover:border-primary">
+<img class="w-full h-full object-contain opacity-60 group-hover:opacity-100 transition-opacity" data-alt="Representación del silencio iniciático" src="https://lh3.googleusercontent.com/aida-public/AB6AXuA23JVEodakaqq5Jm0dybK7_MzH4Z5lOgSjCRKi0Lwi5khmFoATzhMCPneWhetPvaAqS16yLTWPHDDklwFMoHQk32COKPxAtS_YqVfFe2YYFFKrmnQRThxyIc0KpttYRFrLK5MjGL3duRJqfr_xceHB2bErUvNjIl77uFnSLJmJAT1ZoriVhWSAT30IJFDkKpRPkjgqNkmdqdr8UERevBkw08pKSxA0Q8EYJw3YFlN_nowgMfeJaoYog8FBoXw6ft3UWMN8blH08OA"/>
+</div>
+<p class="text-[10px] text-center text-slate-400 uppercase tracking-widest group-hover:text-primary transition-colors">El Silencio</p>
+</div>
+<div class="flex flex-col gap-3 group">
+<div class="aspect-square rounded-lg border border-primary/20 bg-primary/5 flex items-center justify-center p-4 transition-all group-hover:border-primary">
+<img class="w-full h-full object-contain opacity-60 group-hover:opacity-100 transition-opacity" data-alt="Símbolo de la Letra G mística" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCMaz8ENP-iFBrXAVyjof8S-Ja2rzQ_luFChp31JY8lYirD6VJi__qgffPn2ls1-VsoOqEuJbbGxZEsj2x3zeTk5hqgshw9MImEfe654N0Cia1QPDvOQiw9Hnc6JdR1YxVy-ev0T8KvtU7qmQikwnbfFz5HtD-ImUk8baFa09T3f12DvERhdaLBuuPFoZwT5IkuNtaOkzgI4Dw-uG9ZpZdti1tSt6lEqY_63WaeMfse3kDLTWn_28QREg_QYSMQJMIB3amJGDVlnjc"/>
+</div>
+<p class="text-[10px] text-center text-slate-400 uppercase tracking-widest group-hover:text-primary transition-colors">La Letra G</p>
+</div>
+</div>
+</div>
+</main>
+<!-- Footer -->
+<footer class="border-t border-primary/20 px-6 py-12 md:px-20 lg:px-40 bg-black">
+<div class="flex flex-col md:flex-row justify-between items-center gap-8">
+<div class="flex items-center gap-4 text-primary">
+<img class="size-8" data-alt="Logo pequeño Caballero de los Andes" src="https://lh3.googleusercontent.com/aida-public/AB6AXuA8UfVfYh8keloX75oUwqYJ16TQCWxl5uGjtxJk7UGhAAZY6InL5_BBgN5cyR46P-c2ROyMzFBlJ7ggFolxGDBSSy2ulMx6x4PgHr_20OfndSTgKuZDIbj34Qqh54laa4prTiBQ6lA_wupp1Np7BOBZjGr3TYTApG0hdM_T_0uqcFCQ2-G99htee_6wrjZZxtp3CbBrlcfioavehxaKoSWiYBFd8UN3mwwk499-BBNLBYq_NGTg8AvXQ0IotsTvaxLF0PKtnGrnNwA"/>
+<span class="font-serif-title tracking-widest uppercase font-bold">Caballero de los Andes</span>
+</div>
+<div class="flex gap-6">
+<a class="text-slate-500 hover:text-primary transition-colors" href="#"><span class="material-symbols-outlined">share</span></a>
+<a class="text-slate-500 hover:text-primary transition-colors" href="#"><span class="material-symbols-outlined">mail</span></a>
+<a class="text-slate-500 hover:text-primary transition-colors" href="#"><span class="material-symbols-outlined">location_on</span></a>
+</div>
+<p class="text-slate-600 text-xs uppercase tracking-widest">A L.'. G.'. D.'. G.'. A.'. D.'. U.'.</p>
+</div>
+</footer>
+</div>
+</div>
+</body></html>

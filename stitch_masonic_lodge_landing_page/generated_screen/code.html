@@ -1,0 +1,257 @@
+<!DOCTYPE html>
+
+<html class="scroll-smooth" lang="es"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Manual de Estilo: Caballero de los Andes</title>
+<!-- Tailwind CSS v3 CDN -->
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<!-- Google Fonts: Cinzel for Mystic/Serif, Montserrat for Modern/Sans -->
+<link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;700&amp;family=Montserrat:wght@300;400;600&amp;display=swap" rel="stylesheet"/>
+<script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            'mystic-gold': '#f4c025',
+            'deep-black': '#000000',
+            'accent-gold': '#d4af37',
+          },
+          fontFamily: {
+            'mystic': ['Cinzel', 'serif'],
+            'modern': ['Montserrat', 'sans-serif'],
+          }
+        }
+      }
+    }
+  </script>
+<!-- BEGIN: Custom Style Overrides -->
+<style data-purpose="custom-theme">
+    body {
+      background-color: #000000;
+      color: #ffffff;
+      font-family: 'Montserrat', sans-serif;
+    }
+
+    .glass-card {
+      background: rgba(255, 255, 255, 0.03);
+      backdrop-filter: blur(10px);
+      -webkit-backdrop-filter: blur(10px);
+      border: 1px solid rgba(244, 192, 37, 0.2);
+      border-radius: 12px;
+    }
+
+    .neon-border {
+      box-shadow: 0 0 15px rgba(244, 192, 37, 0.3);
+      border: 1px solid #f4c025;
+    }
+
+    .gold-gradient-text {
+      background: linear-gradient(to bottom, #f4c025 0%, #d4af37 100%);
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+    }
+
+    code {
+      font-family: 'Courier New', Courier, monospace;
+    }
+
+    .syntax-keyword { color: #f4c025; }
+    .syntax-var { color: #ffffff; }
+    .syntax-val { color: #a3a3a3; }
+    .syntax-class { color: #f4c025; font-weight: bold; }
+
+    /* Custom Scrollbar */
+    ::-webkit-scrollbar {
+      width: 8px;
+    }
+    ::-webkit-scrollbar-track {
+      background: #000;
+    }
+    ::-webkit-scrollbar-thumb {
+      background: #f4c025;
+      border-radius: 4px;
+    }
+  </style>
+<!-- END: Custom Style Overrides -->
+</head>
+<body class="antialiased selection:bg-mystic-gold selection:text-black">
+<!-- BEGIN: MainHeader -->
+<header class="sticky top-0 z-50 bg-black/80 backdrop-blur-md border-b border-mystic-gold/30 py-4" data-purpose="main-header">
+<div class="container mx-auto px-6 flex items-center justify-between">
+<div class="flex items-center gap-4">
+<!-- Logo from provided data -->
+<img alt="Caballero de los Andes Logo" class="h-16 w-16 object-contain rounded-full border border-mystic-gold/50 shadow-[0_0_10px_rgba(244,192,37,0.4)]" data-purpose="header-logo" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBmMuutWMEsIV7w0H_nJBGbJ8QWYhWLY0vkPuHSk0R9hW9gTt8YjlEb_nFcYsklAMrdwbveW77yNUymevL7LNBsR5i5FllY3vG9AIIakMXIMJW1TZKgj65hRQRkGzNB6U6xicDPWYSydWDxqhH9ZpcT-XEwHXMIHQzArZxQRunKUztot7Vq0gGnyLoxNi8wIdaoP1v4-wnke1YuVoVMSn4pfYMOxasxSBaBXylT01s4cxOY_9DWnM6QaEQvxZMSwaBJT4i7uY4xJa8"/>
+<h1 class="font-mystic text-xl md:text-2xl gold-gradient-text uppercase tracking-widest">Caballero de los Andes</h1>
+</div>
+<nav class="hidden md:block">
+<ul class="flex gap-8 font-modern text-xs uppercase tracking-[0.2em] text-mystic-gold/80">
+<li><a class="hover:text-mystic-gold transition-colors" href="#colores">Colores</a></li>
+<li><a class="hover:text-mystic-gold transition-colors" href="#tipografia">Tipografía</a></li>
+<li><a class="hover:text-mystic-gold transition-colors" href="#codigo">Código</a></li>
+<li><a class="hover:text-mystic-gold transition-colors" href="#guia">Guía</a></li>
+</ul>
+</nav>
+</div>
+</header>
+<!-- END: MainHeader -->
+<main class="container mx-auto px-6 py-12">
+<!-- BEGIN: TitleSection -->
+<section class="mb-20 text-center" data-purpose="hero-title">
+<h2 class="font-mystic text-4xl md:text-6xl mb-4 text-white uppercase tracking-tighter">Manual de Estilo</h2>
+<p class="font-modern text-mystic-gold text-lg tracking-[0.3em] font-light">NEGRO Y ORO • TEMA MAESTRO</p>
+<div class="w-24 h-px bg-mystic-gold mx-auto mt-8 opacity-50"></div>
+</section>
+<!-- END: TitleSection -->
+<!-- BEGIN: ColorPalette -->
+<section class="mb-24" data-purpose="color-palette" id="colores">
+<h3 class="font-mystic text-2xl text-mystic-gold mb-8 border-l-4 border-mystic-gold pl-4">Paleta de Colores</h3>
+<div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+<!-- Deep Black -->
+<div class="glass-card p-6 flex flex-col items-center text-center">
+<div class="w-full h-32 bg-black border border-white/10 rounded-lg mb-4"></div>
+<span class="font-mystic text-lg">Negro Profundo</span>
+<code class="text-mystic-gold mt-2">#000000</code>
+<p class="text-xs text-gray-400 mt-4 font-modern">Fondo sólido principal para máxima elegancia y enfoque.</p>
+</div>
+<!-- Mystic Gold -->
+<div class="glass-card p-6 flex flex-col items-center text-center neon-border">
+<div class="w-full h-32 bg-mystic-gold rounded-lg mb-4 shadow-[0_0_20px_rgba(244,192,37,0.5)]"></div>
+<span class="font-mystic text-lg">Oro Místico</span>
+<code class="text-black font-bold mt-2 bg-mystic-gold px-2 rounded">#f4c025</code>
+<p class="text-xs text-gray-400 mt-4 font-modern">Color de acento primario para elementos de iluminación y jerarquía.</p>
+</div>
+<!-- Secondary Accents -->
+<div class="glass-card p-6 flex flex-col items-center text-center">
+<div class="w-full h-32 bg-[#d4af37] rounded-lg mb-4 opacity-70"></div>
+<span class="font-mystic text-lg">Acentos Secundarios</span>
+<code class="text-mystic-gold mt-2">#d4af37</code>
+<p class="text-xs text-gray-400 mt-4 font-modern">Tonos tierra metálicos para bordes y degradados sutiles.</p>
+</div>
+</div>
+</section>
+<!-- END: ColorPalette -->
+<!-- BEGIN: Typography -->
+<section class="mb-24" data-purpose="typography-specs" id="tipografia">
+<h3 class="font-mystic text-2xl text-mystic-gold mb-8 border-l-4 border-mystic-gold pl-4">Tipografía</h3>
+<div class="grid grid-cols-1 lg:grid-cols-2 gap-12">
+<div class="glass-card p-8">
+<p class="text-xs text-mystic-gold uppercase tracking-widest mb-4">Encabezados (Serif)</p>
+<h4 class="font-mystic text-5xl mb-4">Cinzel Regular</h4>
+<p class="font-mystic text-xl mb-6 opacity-80">El conocimiento es la luz en la oscuridad del mundo.</p>
+<p class="text-sm text-gray-400 font-modern italic">Utilizado para títulos, citas importantes y nombres de grados masónicos. Evoca antigüedad y respeto.</p>
+</div>
+<div class="glass-card p-8">
+<p class="text-xs text-mystic-gold uppercase tracking-widest mb-4">Cuerpo de Texto (Sans-Serif)</p>
+<h4 class="font-modern text-4xl font-light mb-4 tracking-tight">Montserrat</h4>
+<p class="font-modern text-base leading-relaxed opacity-70">
+            Esta tipografía moderna asegura la legibilidad en pantallas digitales, manteniendo un aire de sofisticación tecnológica y minimalismo.
+          </p>
+<p class="text-sm text-gray-400 font-modern mt-6 italic">Utilizado para párrafos, instrucciones y navegación técnica.</p>
+</div>
+</div>
+</section>
+<!-- END: Typography -->
+<!-- BEGIN: CodeBlock -->
+<section class="mb-24" data-purpose="css-variables" id="codigo">
+<div class="flex items-center justify-between mb-8">
+<h3 class="font-mystic text-2xl text-mystic-gold border-l-4 border-mystic-gold pl-4">Variables Maestras CSS</h3>
+<span class="text-xs font-modern text-gray-500 uppercase tracking-widest">Version 1.0.0</span>
+</div>
+<div class="bg-[#050505] border border-mystic-gold/20 rounded-xl overflow-hidden shadow-2xl">
+<div class="flex items-center gap-2 px-4 py-2 bg-white/5 border-b border-white/10">
+<div class="w-3 h-3 rounded-full bg-red-500/50"></div>
+<div class="w-3 h-3 rounded-full bg-yellow-500/50"></div>
+<div class="w-3 h-3 rounded-full bg-green-500/50"></div>
+<span class="text-[10px] text-gray-500 ml-4 font-mono">caballero-andes-theme.css</span>
+</div>
+<pre class="p-6 overflow-x-auto text-sm leading-relaxed"><code data-purpose="code-content">
+<span class="syntax-keyword">:root</span> {
+  <span class="syntax-var">--gold-neon</span>: <span class="syntax-val">#f4c025</span>;
+  <span class="syntax-var">--bg-dark</span>: <span class="syntax-val">#000000</span>;
+  <span class="syntax-var">--glass-bg</span>: <span class="syntax-val">rgba(255, 255, 255, 0.03)</span>;
+  <span class="syntax-var">--font-mystic</span>: <span class="syntax-val">'Cinzel', serif</span>;
+  <span class="syntax-var">--font-modern</span>: <span class="syntax-val">'Montserrat', sans-serif</span>;
+}
+
+<span class="syntax-class">.gold-text</span> {
+  <span class="syntax-var">color</span>: <span class="syntax-keyword">var(--gold-neon)</span>;
+  <span class="syntax-var">text-shadow</span>: <span class="syntax-val">0 0 10px rgba(244, 192, 37, 0.5)</span>;
+}
+
+<span class="syntax-class">.neon-border</span> {
+  <span class="syntax-var">border</span>: <span class="syntax-val">1px solid var(--gold-neon)</span>;
+  <span class="syntax-var">box-shadow</span>: <span class="syntax-val">0 0 15px rgba(244, 192, 37, 0.3)</span>;
+}
+
+<span class="syntax-class">.glass-card</span> {
+  <span class="syntax-var">background</span>: <span class="syntax-keyword">var(--glass-bg)</span>;
+  <span class="syntax-var">backdrop-filter</span>: <span class="syntax-val">blur(12px)</span>;
+  <span class="syntax-var">border</span>: <span class="syntax-val">1px solid rgba(244, 192, 37, 0.1)</span>;
+}
+
+<span class="syntax-class">.fade-in-futuristic</span> {
+  <span class="syntax-var">animation</span>: <span class="syntax-val">fadeIn 1.2s cubic-bezier(0.39, 0.575, 0.565, 1) both</span>;
+}
+
+<span class="syntax-keyword">@keyframes</span> fadeIn {
+  <span class="syntax-keyword">0%</span> { <span class="syntax-var">opacity</span>: <span class="syntax-val">0</span>; <span class="syntax-var">filter</span>: <span class="syntax-val">blur(10px)</span>; }
+  <span class="syntax-keyword">100%</span> { <span class="syntax-var">opacity</span>: <span class="syntax-val">1</span>; <span class="syntax-var">filter</span>: <span class="syntax-val">blur(0)</span>; }
+}</code></pre>
+</div>
+</section>
+<!-- END: CodeBlock -->
+<!-- BEGIN: UsageGuide -->
+<section class="mb-24" data-purpose="usage-guide" id="guia">
+<h3 class="font-mystic text-2xl text-mystic-gold mb-8 border-l-4 border-mystic-gold pl-4">Guía de Uso</h3>
+<div class="grid grid-cols-1 md:grid-cols-2 gap-8 font-modern">
+<div class="flex gap-4">
+<span class="text-4xl font-mystic text-mystic-gold opacity-30">01</span>
+<div>
+<h5 class="text-lg font-semibold mb-2">Importar Recursos</h5>
+<p class="text-sm text-gray-400 leading-relaxed">
+              Asegúrese de incluir las fuentes Cinzel y Montserrat desde Google Fonts en el &lt;head&gt; de su documento.
+            </p>
+</div>
+</div>
+<div class="flex gap-4">
+<span class="text-4xl font-mystic text-mystic-gold opacity-30">02</span>
+<div>
+<h5 class="text-lg font-semibold mb-2">Aplicar Fondo</h5>
+<p class="text-sm text-gray-400 leading-relaxed">
+              Defina el color de fondo del cuerpo como #000000 para permitir que los efectos de cristal (glassmorphism) y neón resalten correctamente.
+            </p>
+</div>
+</div>
+<div class="flex gap-4">
+<span class="text-4xl font-mystic text-mystic-gold opacity-30">03</span>
+<div>
+<h5 class="text-lg font-semibold mb-2">Estructura de Contenedores</h5>
+<p class="text-sm text-gray-400 leading-relaxed">
+              Utilice la clase <code class="text-mystic-gold">.glass-card</code> para secciones de contenido. Combine con <code class="text-mystic-gold">.neon-border</code> para elementos destacados o CTAs.
+            </p>
+</div>
+</div>
+<div class="flex gap-4">
+<span class="text-4xl font-mystic text-mystic-gold opacity-30">04</span>
+<div>
+<h5 class="text-lg font-semibold mb-2">Animaciones</h5>
+<p class="text-sm text-gray-400 leading-relaxed">
+              Agregue <code class="text-mystic-gold">.fade-in-futuristic</code> a los elementos de carga inicial para una transición suave y etérea.
+            </p>
+</div>
+</div>
+</div>
+</section>
+<!-- END: UsageGuide -->
+</main>
+<!-- BEGIN: Footer -->
+<footer class="border-t border-white/10 py-12 bg-[#050505]">
+<div class="container mx-auto px-6 text-center">
+<img alt="Footer Logo" class="h-12 mx-auto mb-6 grayscale opacity-50 hover:grayscale-0 hover:opacity-100 transition-all duration-700" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCiU5keevDtAJGeYsLwIQSFyP94m0URG-BvWHQ4Ghwt-w7mqcMO28-t2G-1MfI4gQLuXPgVOc0h1BuTZTR1frihgWGsynK31_Fu4mRRNzMjE8GJsDbztpoltcvtVGv54wiaSMVdPpncoKkWRvBjT5_0oU8BLu29TifyL6ETZjvW_xgNw3yxDX8gyvHQ--8szs8gUgqXyqjGBi8z3UO9_oe9ihl8EiZFdxIgV_uKNnqWEC69SPN9mXZK4sgLtBiY4w-nyq9mzZMFouQ"/>
+<p class="font-mystic text-xs tracking-widest text-mystic-gold/50 mb-2 uppercase">Logia Masónica "Caballero de los Andes"</p>
+<p class="font-modern text-[10px] text-gray-600 uppercase tracking-[0.4em]">Propiedad Intelectual • Archivo Maestro de Estilo Digital</p>
+</div>
+</footer>
+<!-- END: Footer -->
+</body></html>

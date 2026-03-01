@@ -1,0 +1,293 @@
+<!DOCTYPE html>
+<html lang="es"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;700;900&amp;family=Public+Sans:wght@300;400;500;600;700;900&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    colors: {
+                        "primary": "#D4AF37", 
+                        "charcoal": "#0A0A0B", 
+                        "deep-night": "#050505",
+                        "sacred-border": "#1A1B1E",
+                    },
+                    fontFamily: {
+                        "display": ["Cinzel", "serif"],
+                        "sans": ["Public Sans", "sans-serif"]
+                    },
+                    borderRadius: {
+                        "DEFAULT": "1px",
+                        "lg": "2px",
+                        "xl": "4px",
+                        "full": "9999px"
+                    },
+                },
+            },
+        }
+    </script>
+<style type="text/tailwindcss">
+        @layer base {
+            body {
+                @apply bg-deep-night text-white font-sans;
+                background-image: url("https://www.transparenttextures.com/patterns/stardust.png");
+                background-attachment: fixed;
+            }
+        }
+        .sacred-ledger-card {
+            background-color: rgba(10, 10, 11, 0.95);
+            border: 1px solid rgba(212, 175, 55, 0.12);
+        }
+        .gold-header {
+            color: #D4AF37;
+            text-transform: uppercase;
+            letter-spacing: 0.15em;
+            font-family: 'Cinzel', serif;
+        }
+        .nav-link {
+            @apply text-white/50 hover:text-primary transition-all duration-300 text-xs font-bold uppercase tracking-[0.25em] py-2;
+        }
+        .nav-link-active {
+            @apply text-primary border-b-2 border-primary/60;
+        }
+        .stone-shadow {
+            box-shadow: 0 10px 30px -10px rgba(0,0,0,0.8);
+        }
+    </style>
+</head>
+<body class="dark selection:bg-primary/30 selection:text-primary">
+<div class="relative flex h-auto min-h-screen w-full flex-col overflow-x-hidden">
+<header class="flex items-center justify-between border-b border-white/5 px-6 md:px-20 py-6 bg-deep-night/90 backdrop-blur-xl sticky top-0 z-50">
+<div class="flex items-center gap-6">
+<div class="size-14 flex items-center justify-center border border-primary/20 p-1.5 bg-black/40">
+<img alt="Logotipo oficial de la Orden Masónica" class="h-full w-auto object-contain brightness-110" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDC_6Fa_3ZhKYshexOzy2dKcgpGDEkFDEl-ZFNchtlUtJPifwbSoZeyUUJVxVfOWWFRe6MCtVSnMf7E7jPBCX5my44WXwhLv51BigGsN8997Np56JQn9yJN9B12C4E3BX9n8SZeGfBzpoChVusx9zmk4kKBEf664FC4nkNU8RnNsmHEkLclVXIjAYV1rvt8z9pcjvh_KG6560cMFRJzSOdpVsF3ajdTzYy9Z9YumD0kB5ODDifEbjWkUyScE9LAffDLFAv8csd_u10"/>
+</div>
+<div class="flex flex-col">
+<h2 class="gold-header text-xl md:text-2xl font-bold leading-tight tracking-[0.2em]">Orden Masónica</h2>
+<span class="text-[10px] tracking-[0.4em] text-white/40 font-black uppercase">Gran Logia Regular</span>
+</div>
+</div>
+<div class="flex items-center gap-12">
+<nav class="hidden lg:flex items-center gap-10">
+<a class="nav-link" href="#">Inicio</a>
+<a class="nav-link nav-link-active" href="#">Agenda</a>
+<a class="nav-link group flex items-center gap-2" href="#">
+<span class="material-symbols-outlined text-[16px] opacity-0 group-hover:opacity-100 transition-opacity">key</span>
+                        Iniciar Sesión
+                    </a>
+<a class="nav-link" href="#">Trazados</a>
+</nav>
+<div class="flex items-center gap-5">
+<button class="flex size-11 items-center justify-center border border-white/10 text-white/60 hover:text-primary hover:border-primary/40 transition-all bg-white/5">
+<span class="material-symbols-outlined text-xl">notifications</span>
+</button>
+<div class="border border-primary/30 p-1 bg-primary/5">
+<div class="size-9 bg-cover bg-center grayscale hover:grayscale-0 transition-all cursor-pointer" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuBNc41eWQOjLq8Opmb-uY1VKt5Ssm5AB7pjSYOWczAhYICYVdDyQhheEfNRL9TDlhtNQvU56e9Dq6krW4qxul2Xg7iTX82Q5st4SgXX0tLnvBTfdPdYJZSYeCunRzDWJI3F6gJCEEuDkC7I2jUolsqZnYJbd86bpvb_tk-aIIU426waH62Ioy85I1HbMJEE7015NNsE26JgLiM94d0yl-uQ2uyr6dH7D64i6pA6uFGsiMAf8VZe8e0KT5MKEEC0o_8SAy9dwYjYkuY");'></div>
+</div>
+</div>
+</div>
+</header>
+<main class="layout-container flex flex-col flex-1 px-6 md:px-20 py-16 max-w-7xl mx-auto w-full">
+<div class="flex flex-col md:flex-row justify-between items-end gap-10 mb-20 border-l-[6px] border-primary pl-10">
+<div class="max-w-3xl">
+<h1 class="gold-header text-5xl md:text-7xl font-black leading-[1.1] mb-6">
+                        Agenda de Tenidas <br/>&amp; Trabajos Sagrados
+                    </h1>
+<p class="text-white/90 text-2xl font-light leading-relaxed max-w-2xl">
+                        Registro oficial de actividades litúrgicas y ceremonias. <br/>
+<span class="text-primary font-bold italic opacity-90 block mt-2 text-lg">"El orden en el tiempo refleja el orden en el espíritu."</span>
+</p>
+</div>
+<div class="flex items-center gap-4 text-primary font-black tracking-[0.3em] uppercase text-xs pb-3 border-b border-primary/20">
+<span class="material-symbols-outlined text-2xl">account_balance</span>
+<span>Templo Mayor</span>
+</div>
+</div>
+<div class="grid grid-cols-1 lg:grid-cols-12 gap-16">
+<aside class="lg:col-span-4 flex flex-col gap-12">
+<div class="sacred-ledger-card p-10 border-t-[5px] border-t-primary stone-shadow">
+<div class="flex items-center justify-between mb-10">
+<button class="text-primary p-2 hover:bg-primary/10 border border-primary/20 transition-colors">
+<span class="material-symbols-outlined">chevron_left</span>
+</button>
+<h3 class="gold-header text-xl font-black">Marzo 2024</h3>
+<button class="text-primary p-2 hover:bg-primary/10 border border-primary/20 transition-colors">
+<span class="material-symbols-outlined">chevron_right</span>
+</button>
+</div>
+<div class="grid grid-cols-7 text-center text-[11px] font-black text-primary/40 mb-6 tracking-[0.2em]">
+<span>DOM</span><span>LUN</span><span>MAR</span><span>MIÉ</span><span>JUE</span><span>VIE</span><span>SÁB</span>
+</div>
+<div class="grid grid-cols-7 gap-1">
+<div class="h-12 flex items-center justify-center text-white/10 font-bold text-sm">26</div>
+<div class="h-12 flex items-center justify-center text-white/10 font-bold text-sm">27</div>
+<div class="h-12 flex items-center justify-center text-white/10 font-bold text-sm">28</div>
+<div class="h-12 flex items-center justify-center font-bold text-white/90 border border-white/5 hover:bg-white/5 cursor-default transition-colors">1</div>
+<div class="h-12 flex items-center justify-center font-bold text-white/90 border border-white/5 hover:bg-white/5 cursor-default transition-colors">2</div>
+<div class="h-12 flex items-center justify-center font-bold text-white/90 border border-white/5 hover:bg-white/5 cursor-default transition-colors">3</div>
+<div class="h-12 flex items-center justify-center font-bold text-white/90 border border-white/5 hover:bg-white/5 cursor-default transition-colors">4</div>
+<div class="h-12 flex items-center justify-center relative bg-primary/10 border-2 border-primary stone-shadow z-10">
+<span class="relative font-black text-primary text-xl">5</span>
+</div>
+<div class="h-12 flex items-center justify-center font-bold text-white/90 border border-white/5">6</div>
+<div class="h-12 flex items-center justify-center font-bold text-white/90 border border-white/5">7</div>
+<div class="h-12 flex items-center justify-center font-bold text-white/90 border border-white/5">8</div>
+<div class="h-12 flex items-center justify-center font-bold text-white/90 border border-white/5">9</div>
+<div class="h-12 flex items-center justify-center font-bold text-white/90 border border-white/5">10</div>
+<div class="h-12 flex items-center justify-center font-bold text-white/90 border border-white/5">11</div>
+<div class="h-12 flex items-center justify-center relative border border-primary/50 cursor-pointer hover:bg-primary/20 transition-all">
+<div class="size-2 bg-primary absolute top-1.5 right-1.5"></div>
+<span class="font-black text-white">12</span>
+</div>
+<div class="h-12 flex items-center justify-center font-bold text-white/90 border border-white/5">13</div>
+<div class="h-12 flex items-center justify-center font-bold text-white/90 border border-white/5">14</div>
+<div class="h-12 flex items-center justify-center font-bold text-white/90 border border-white/5">15</div>
+<div class="h-12 flex items-center justify-center font-bold text-white/90 border border-white/5">16</div>
+<div class="h-12 flex items-center justify-center font-bold text-white/90 border border-white/5">17</div>
+<div class="h-12 flex items-center justify-center font-bold text-white/90 border border-white/5">18</div>
+<div class="h-12 flex items-center justify-center relative border border-primary/50 cursor-pointer hover:bg-primary/20 transition-all">
+<div class="size-2 bg-primary absolute top-1.5 right-1.5"></div>
+<span class="font-black text-white">19</span>
+</div>
+<div class="h-12 flex items-center justify-center font-bold text-white/90 border border-white/5">20</div>
+<div class="h-12 flex items-center justify-center relative border border-emerald-500/50 cursor-pointer hover:bg-emerald-500/10 transition-all">
+<div class="size-2 bg-emerald-500 absolute top-1.5 right-1.5"></div>
+<span class="font-black text-white">21</span>
+</div>
+<div class="h-12 flex items-center justify-center font-bold text-white/90 border border-white/5">22</div>
+<div class="h-12 flex items-center justify-center font-bold text-white/90 border border-white/5">23</div>
+<div class="h-12 flex items-center justify-center font-bold text-white/90 border border-white/5">24</div>
+<div class="h-12 flex items-center justify-center font-bold text-white/90 border border-white/5">25</div>
+<div class="h-12 flex items-center justify-center font-bold text-white/90 border border-white/5">26</div>
+<div class="h-12 flex items-center justify-center font-bold text-white/90 border border-white/5">27</div>
+<div class="h-12 flex items-center justify-center font-bold text-white/90 border border-white/5">28</div>
+<div class="h-12 flex items-center justify-center font-bold text-white/90 border border-white/5">29</div>
+<div class="h-12 flex items-center justify-center font-bold text-white/90 border border-white/5">30</div>
+<div class="h-12 flex items-center justify-center font-bold text-white/90 border border-white/5">31</div>
+</div>
+</div>
+<div class="flex flex-col gap-6">
+<h4 class="gold-header text-[11px] font-black px-1 border-b border-white/10 pb-3">Claves de los Trabajos</h4>
+<div class="space-y-3">
+<div class="flex items-center gap-4 p-5 sacred-ledger-card border-none hover:bg-white/5 transition-colors">
+<div class="size-3.5 bg-primary shadow-[0_0_10px_rgba(212,175,55,0.3)]"></div>
+<span class="text-xs font-black tracking-[0.2em] uppercase text-white/80">Tenidas Ordinarias</span>
+</div>
+<div class="flex items-center gap-4 p-5 sacred-ledger-card border-none hover:bg-white/5 transition-colors">
+<div class="size-3.5 bg-emerald-600 shadow-[0_0_10px_rgba(5,150,105,0.3)]"></div>
+<span class="text-xs font-black tracking-[0.2em] uppercase text-white/80">Solsticios &amp; Equinoccios</span>
+</div>
+<div class="flex items-center gap-4 p-5 sacred-ledger-card border-none hover:bg-white/5 transition-colors">
+<div class="size-3.5 bg-amber-600 shadow-[0_0_10px_rgba(180,83,9,0.3)]"></div>
+<span class="text-xs font-black tracking-[0.2em] uppercase text-white/80">Banquetes de Orden</span>
+</div>
+</div>
+</div>
+</aside>
+<div class="lg:col-span-8 flex flex-col gap-10">
+<div class="flex justify-between items-center border-b border-white/10 pb-6">
+<h3 class="gold-header text-3xl font-black">Actividades de Marzo</h3>
+<button class="text-[10px] font-black uppercase tracking-[0.3em] text-deep-night bg-primary px-8 py-4 hover:bg-white transition-all stone-shadow">Exportar Registro</button>
+</div>
+<div class="space-y-10">
+<div class="flex flex-col md:flex-row gap-0 sacred-ledger-card overflow-hidden group hover:border-primary/60 transition-all duration-500 stone-shadow">
+<div class="flex flex-col items-center justify-center min-w-[150px] bg-white/5 border-b md:border-b-0 md:border-r border-white/5 py-10 group-hover:bg-primary/10 transition-colors">
+<span class="text-6xl font-black text-primary font-display mb-1">05</span>
+<span class="text-[10px] uppercase font-black text-white/60 tracking-[0.4em]">Marzo</span>
+</div>
+<div class="flex-1 p-10 flex flex-col gap-6">
+<div class="flex justify-between items-start">
+<h4 class="text-3xl font-black uppercase text-white group-hover:text-primary transition-colors font-display leading-snug">Tenida Ordinaria <br/>de Aprendices</h4>
+<span class="material-symbols-outlined text-primary/40 text-4xl group-hover:text-primary transition-colors">token</span>
+</div>
+<div class="flex flex-wrap gap-8 text-[11px] font-black text-white/50 uppercase tracking-[0.25em]">
+<p class="flex items-center gap-3">
+<span class="material-symbols-outlined text-primary text-xl">schedule</span>
+<span class="text-white">19:30 Horas</span>
+</p>
+<p class="flex items-center gap-3">
+<span class="material-symbols-outlined text-primary text-xl">location_on</span>
+<span class="text-white">Templo de las Columnas</span>
+</p>
+</div>
+<div class="flex flex-wrap gap-4 pt-4 border-t border-white/5">
+<span class="px-5 py-2.5 border border-primary/40 text-primary text-[10px] font-black uppercase tracking-widest bg-primary/5">Liturgia Grado I</span>
+<span class="px-5 py-2.5 bg-white text-deep-night text-[10px] font-black uppercase tracking-widest">Asistencia Obligatoria</span>
+</div>
+</div>
+</div>
+<div class="flex flex-col md:flex-row gap-0 sacred-ledger-card overflow-hidden group hover:border-amber-600/60 transition-all duration-500 stone-shadow">
+<div class="flex flex-col items-center justify-center min-w-[150px] bg-white/5 border-b md:border-b-0 md:border-r border-white/5 py-10 group-hover:bg-amber-600/10 transition-colors">
+<span class="text-6xl font-black text-amber-500 font-display mb-1">12</span>
+<span class="text-[10px] uppercase font-black text-white/60 tracking-[0.4em]">Marzo</span>
+</div>
+<div class="flex-1 p-10 flex flex-col gap-6">
+<div class="flex justify-between items-start">
+<h4 class="text-3xl font-black uppercase text-white group-hover:text-amber-500 transition-colors font-display leading-snug">Ágape Fraternal <br/>de Maestros</h4>
+<span class="material-symbols-outlined text-amber-500/40 text-4xl group-hover:text-amber-500 transition-colors">restaurant</span>
+</div>
+<div class="flex flex-wrap gap-8 text-[11px] font-black text-white/50 uppercase tracking-[0.25em]">
+<p class="flex items-center gap-3">
+<span class="material-symbols-outlined text-amber-500 text-xl">schedule</span>
+<span class="text-white">21:00 Horas</span>
+</p>
+<p class="flex items-center gap-3">
+<span class="material-symbols-outlined text-amber-500 text-xl">location_on</span>
+<span class="text-white">Salón de los Banquetes</span>
+</p>
+</div>
+<div class="flex flex-wrap gap-4 pt-4 border-t border-white/5">
+<span class="px-5 py-2.5 border border-amber-600/40 text-amber-600 text-[10px] font-black uppercase tracking-widest bg-amber-600/5">Banquete de Orden</span>
+<span class="px-5 py-2.5 bg-white text-deep-night text-[10px] font-black uppercase tracking-widest">Traje de Etiqueta</span>
+</div>
+</div>
+</div>
+<div class="flex flex-col md:flex-row gap-0 sacred-ledger-card overflow-hidden group hover:border-emerald-600/60 transition-all duration-500 stone-shadow">
+<div class="flex flex-col items-center justify-center min-w-[150px] bg-white/5 border-b md:border-b-0 md:border-r border-white/5 py-10 group-hover:bg-emerald-600/10 transition-colors">
+<span class="text-6xl font-black text-emerald-500 font-display mb-1">21</span>
+<span class="text-[10px] uppercase font-black text-white/60 tracking-[0.4em]">Marzo</span>
+</div>
+<div class="flex-1 p-10 flex flex-col gap-6">
+<div class="flex justify-between items-start">
+<h4 class="text-3xl font-black uppercase text-white group-hover:text-emerald-500 transition-colors font-display leading-snug">Ceremonia de <br/>Equinoccio</h4>
+<span class="material-symbols-outlined text-emerald-500/40 text-4xl group-hover:text-emerald-500 transition-colors">flare</span>
+</div>
+<div class="flex flex-wrap gap-8 text-[11px] font-black text-white/50 uppercase tracking-[0.25em]">
+<p class="flex items-center gap-3">
+<span class="material-symbols-outlined text-emerald-500 text-xl">schedule</span>
+<span class="text-white">18:00 Horas</span>
+</p>
+<p class="flex items-center gap-3">
+<span class="material-symbols-outlined text-emerald-500 text-xl">location_on</span>
+<span class="text-white">Valle Sagrado</span>
+</p>
+</div>
+<div class="flex flex-wrap gap-4 pt-4 border-t border-white/5">
+<span class="px-5 py-2.5 border border-emerald-500/40 text-emerald-500 text-[10px] font-black uppercase tracking-widest bg-emerald-500/5">Gran Evento Ritual</span>
+<span class="px-5 py-2.5 bg-white text-deep-night text-[10px] font-black uppercase tracking-widest italic font-serif opacity-80">A:. L:. G:. D:. G:. A:. D:. U:.</span>
+</div>
+</div>
+</div>
+</div>
+<footer class="mt-20 pt-12 border-t border-white/5">
+<div class="flex flex-col md:flex-row justify-between items-center gap-8 text-[10px] text-white/30 uppercase tracking-[0.5em] font-black">
+<div class="flex items-center gap-8">
+<span class="hover:text-primary transition-colors cursor-default">Fidelidad</span>
+<span class="size-1.5 bg-primary/40 rotate-45"></span>
+<span class="hover:text-primary transition-colors cursor-default">Unión</span>
+<span class="size-1.5 bg-primary/40 rotate-45"></span>
+<span class="hover:text-primary transition-colors cursor-default">Silencio</span>
+</div>
+<p class="font-bold opacity-60 tracking-[0.2em]">© 2024 Logia Simbólica — Registro Sagrado de Archivos</p>
+</div>
+</footer>
+</div>
+</div>
+</main>
+</div>
+
+</body></html>

@@ -1,0 +1,158 @@
+<!DOCTYPE html>
+
+<html class="dark" lang="es"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@200;400;700;800&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            colors: {
+              "primary": "#f4c025",
+              "background-light": "#f8f8f5",
+              "background-dark": "#000000",
+            },
+            fontFamily: {
+              "display": ["Manrope", "sans-serif"]
+            },
+            borderRadius: {"DEFAULT": "0.125rem", "lg": "0.25rem", "xl": "0.5rem", "full": "0.75rem"},
+          },
+        },
+      }
+    </script>
+<style>
+        .glass-card {
+            background: rgba(244, 192, 37, 0.05);
+            backdrop-filter: blur(12px);
+            border: 1px solid rgba(244, 192, 37, 0.2);
+            box-shadow: 0 0 20px rgba(0, 0, 0, 0.5);
+        }
+        .neon-glow {
+            text-shadow: 0 0 10px rgba(244, 192, 37, 0.5), 0 0 20px rgba(244, 192, 37, 0.3);
+        }
+        .gold-gradient-border {
+            position: relative;
+        }
+        .gold-gradient-border::after {
+            content: '';
+            position: absolute;
+            bottom: 0;
+            left: 50%;
+            transform: translateX(-50%);
+            width: 60px;
+            height: 2px;
+            background: linear-gradient(90deg, transparent, #f4c025, transparent);
+        }
+    </style>
+</head>
+<body class="bg-background-light dark:bg-background-dark font-display text-slate-900 dark:text-slate-100 selection:bg-primary/30">
+<div class="relative flex h-auto min-h-screen w-full flex-col overflow-x-hidden">
+<!-- Top Navigation -->
+<header class="fixed top-0 z-50 w-full border-b border-primary/20 bg-black/80 backdrop-blur-md px-6 md:px-20 py-4 flex items-center justify-between">
+<div class="flex items-center gap-3">
+<div class="text-primary">
+<span class="material-symbols-outlined text-3xl">token</span>
+</div>
+<h2 class="text-primary text-xl font-bold tracking-widest uppercase">Caballero de los Andes</h2>
+</div>
+<nav class="hidden md:flex items-center gap-8">
+<a class="text-slate-400 hover:text-primary transition-colors text-sm font-bold tracking-widest" href="#">INICIO</a>
+<a class="text-slate-400 hover:text-primary transition-colors text-sm font-bold tracking-widest border-b border-primary" href="#">LA CADENA</a>
+<a class="text-slate-400 hover:text-primary transition-colors text-sm font-bold tracking-widest" href="#">TEMPLO</a>
+<button class="bg-primary/10 border border-primary/50 text-primary px-4 py-2 rounded-lg text-sm font-bold hover:bg-primary/20 transition-all">
+                    LOGIA VIRTUAL
+                </button>
+</nav>
+<div class="md:hidden text-primary">
+<span class="material-symbols-outlined">menu</span>
+</div>
+</header>
+<main class="flex-1 pt-24 pb-20">
+<!-- Hero Section -->
+<div class="relative px-6 md:px-40 py-12 md:py-24 text-center">
+<div class="absolute inset-0 z-0 opacity-10 flex items-center justify-center overflow-hidden pointer-events-none">
+<img alt="Sacred Masonic Emblem" class="w-[600px] h-[600px] object-contain grayscale brightness-200" data-alt="Faint glowing sacred masonic emblem background pattern" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDUJy6wEyAv5AUyg1H03emE-L_6KQL57Oynubda1PPdu4-7mcZxkh7sS2uCvThicOGGOWN0S1kExNxHF68-RbJJoEkOa0dWyORchGmFVL_RnLNVYT-vd7lXXI7Ps09Aq1v8UIV-fTu8AlwOTWwxC3ktDlU2gQoIEVcf1z1VvZbToQSxX2lk7S1zouEwZEqIBy57k3knuJf80u1ISXxbDZzSMyLp9PVi3o_fVyQ-9v9jgebPW4iJwwi-vmEaT-Rp7Zsri1jOW4e-xBI"/>
+</div>
+<div class="relative z-10 max-w-4xl mx-auto">
+<span class="text-primary text-sm font-black tracking-[0.5em] uppercase mb-4 block">Misterios de la Orden</span>
+<h1 class="text-white text-5xl md:text-7xl font-black leading-tight tracking-tight mb-6 neon-glow">
+                        LA CADENA DE UNIÓN
+                    </h1>
+<h3 class="text-primary text-xl md:text-2xl font-light italic mb-8">
+                        El Lazo Indisoluble de la Fraternidad
+                    </h3>
+<div class="w-24 h-px bg-primary mx-auto mb-8 shadow-[0_0_8px_#f4c025]"></div>
+<p class="text-slate-400 text-lg md:text-xl leading-relaxed max-w-2xl mx-auto">
+                        Una representación del vínculo sagrado que une a todos los masones esparcidos por la superficie de la tierra. Es la comunión de ideales, la fuerza colectiva y el flujo de energía fraternal que trasciende lo material.
+                    </p>
+</div>
+</div>
+<!-- Cards Section -->
+<div class="px-6 md:px-20 grid grid-cols-1 md:grid-cols-3 gap-8 max-w-7xl mx-auto py-12">
+<!-- Card 1 -->
+<div class="glass-card p-8 rounded-xl flex flex-col items-center text-center group hover:border-primary/60 transition-all duration-500">
+<div class="w-16 h-16 rounded-full bg-primary/10 flex items-center justify-center mb-6 border border-primary/30 group-hover:shadow-[0_0_20px_rgba(244,192,37,0.3)] transition-all">
+<span class="material-symbols-outlined text-primary text-4xl">link</span>
+</div>
+<h4 class="text-white text-xl font-bold mb-4 tracking-wide uppercase">Los Eslabones Sagrados</h4>
+<p class="text-slate-400 text-sm leading-relaxed">
+                        Cada hermano es un punto de apoyo y fuerza para el otro, formando una estructura inquebrantable de apoyo mutuo.
+                    </p>
+</div>
+<!-- Card 2 -->
+<div class="glass-card p-8 rounded-xl flex flex-col items-center text-center group hover:border-primary/60 transition-all duration-500">
+<div class="w-16 h-16 rounded-full bg-primary/10 flex items-center justify-center mb-6 border border-primary/30 group-hover:shadow-[0_0_20px_rgba(244,192,37,0.3)] transition-all">
+<span class="material-symbols-outlined text-primary text-4xl">favorite</span>
+</div>
+<h4 class="text-white text-xl font-bold mb-4 tracking-wide uppercase">El Nudo de Amor</h4>
+<p class="text-slate-400 text-sm leading-relaxed">
+                        El vínculo que no conoce fronteras ni lenguajes, solo la verdad trascendental que nos une como una sola familia.
+                    </p>
+</div>
+<!-- Card 3 -->
+<div class="glass-card p-8 rounded-xl flex flex-col items-center text-center group hover:border-primary/60 transition-all duration-500">
+<div class="w-16 h-16 rounded-full bg-primary/10 flex items-center justify-center mb-6 border border-primary/30 group-hover:shadow-[0_0_20px_rgba(244,192,37,0.3)] transition-all">
+<span class="material-symbols-outlined text-primary text-4xl">bolt</span>
+</div>
+<h4 class="text-white text-xl font-bold mb-4 tracking-wide uppercase">Flujo Vital</h4>
+<p class="text-slate-400 text-sm leading-relaxed">
+                        La transmisión de la palabra sagrada y el calor de la hermandad que fluye a través de nuestras manos unidas.
+                    </p>
+</div>
+</div>
+<!-- Quote Section -->
+<div class="mt-20 px-6 max-w-4xl mx-auto text-center">
+<div class="relative p-12 glass-card rounded-2xl border-none">
+<span class="material-symbols-outlined text-primary/40 text-6xl absolute -top-8 left-1/2 -translate-x-1/2">format_quote</span>
+<p class="text-2xl md:text-3xl text-white font-light italic leading-relaxed tracking-wide">
+                        "Que esta cadena de unión sea el símbolo de nuestra fuerza y la garantía de nuestra fidelidad."
+                    </p>
+<div class="mt-8 flex items-center justify-center gap-4">
+<div class="h-px w-12 bg-primary/40"></div>
+<span class="text-primary text-xs font-bold tracking-[0.3em] uppercase">Rito de los Andes</span>
+<div class="h-px w-12 bg-primary/40"></div>
+</div>
+</div>
+</div>
+</main>
+<!-- Footer Decoration -->
+<footer class="py-12 border-t border-primary/10 flex flex-col items-center gap-6">
+<div class="opacity-30">
+<img alt="Footer Logo" class="size-12 grayscale brightness-150" data-alt="Small glowing masonic logo for footer" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAVGBSHZ0z5tdP3p-7WB9isDCcNyHXGbm4D4_FlnGYq-6R3cIeFocjaQqKQse0DIUoPpNdlVELSZ5cw9vyfAXPh40vhLbiNsF84NG_hnIjvXRzsffNvzQIvv8Pkm0rs4wAG8TevA0_40qLtOKc-n8hWIEcgNdtGykCb9XH9xjYnB9wRk-bzn9F5eT8hhGCrFPQXaXQLCcHlnqdES8Neq1lG-tnYV3tAnvF5lTlsMr8ip3AD8-b5L-JaZza_rPWjtPhpCvoNv8eUvU8"/>
+</div>
+<p class="text-slate-500 text-xs tracking-widest uppercase">
+                © 2024 Logia Caballero de los Andes - Al Servicio de la Humanidad
+            </p>
+<div class="flex gap-4">
+<span class="material-symbols-outlined text-slate-500 hover:text-primary cursor-pointer text-xl">all_inclusive</span>
+<span class="material-symbols-outlined text-slate-500 hover:text-primary cursor-pointer text-xl">square_foot</span>
+<span class="material-symbols-outlined text-slate-500 hover:text-primary cursor-pointer text-xl">change_history</span>
+</div>
+</footer>
+</div>
+</body></html>

@@ -1,0 +1,259 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>INSTALACIÓN - R:. L:. S:. Caballeros de los Andes Nro. 181</title>
+    <style>
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+        body { 
+            background: #000; 
+            color: #f4c025; 
+            font-family: 'Courier New', monospace; 
+            line-height: 1.8;
+            padding: 40px 20px;
+        }
+        .container { max-width: 900px; margin: 0 auto; }
+        h1 { 
+            font-size: 28px; 
+            margin-bottom: 10px;
+            text-shadow: 0 0 10px rgba(244, 192, 37, 0.5);
+        }
+        h2 { 
+            font-size: 22px; 
+            margin: 30px 0 15px;
+            color: #ffd740;
+            border-bottom: 1px solid #333;
+            padding-bottom: 10px;
+        }
+        h3 { font-size: 18px; margin: 20px 0 10px; color: #fff; }
+        .step { 
+            background: #0a0a0a; 
+            border: 1px solid #333; 
+            border-left: 4px solid #f4c025;
+            padding: 20px; 
+            margin: 20px 0;
+            border-radius: 0 10px 10px 0;
+        }
+        .step-number { 
+            background: #f4c025; 
+            color: #000; 
+            font-weight: bold; 
+            padding: 5px 15px; 
+            border-radius: 20px;
+            display: inline-block;
+            margin-bottom: 15px;
+        }
+        code { 
+            background: #111; 
+            padding: 2px 8px; 
+            border-radius: 4px;
+            color: #0f0;
+        }
+        .code-block { 
+            background: #0a0a0a; 
+            border: 1px solid #333; 
+            padding: 15px; 
+            margin: 15px 0;
+            border-radius: 8px;
+            overflow-x: auto;
+        }
+        .code-block code { 
+            background: transparent; 
+            padding: 0; 
+            color: #0f0;
+            display: block;
+            white-space: pre;
+        }
+        .warning { 
+            background: #331a00; 
+            border: 1px solid #f4c025; 
+            padding: 15px; 
+            margin: 20px 0;
+            border-radius: 8px;
+        }
+        .success { 
+            background: #0a1a00; 
+            border: 1px solid #0f0; 
+            padding: 15px; 
+            margin: 20px 0;
+            border-radius: 8px;
+        }
+        .button {
+            display: inline-block;
+            background: #f4c025;
+            color: #000;
+            padding: 12px 30px;
+            text-decoration: none;
+            font-weight: bold;
+            border-radius: 8px;
+            margin: 10px 10px 10px 0;
+            transition: all 0.3s;
+        }
+        .button:hover {
+            background: #ffd740;
+            box-shadow: 0 0 20px rgba(244, 192, 37, 0.5);
+        }
+        ul, ol { margin-left: 30px; margin-bottom: 15px; }
+        li { margin: 8px 0; }
+        .logo {
+            width: 80px;
+            height: 80px;
+            margin: 20px auto;
+            display: block;
+            filter: drop-shadow(0 0 20px rgba(244, 192, 37, 0.8));
+            animation: pulse 2s infinite;
+        }
+        @keyframes pulse {
+            0%, 100% { transform: scale(1); opacity: 1; }
+            50% { transform: scale(1.05); opacity: 0.9; }
+        }
+        .credentials {
+            background: #1a0a0a;
+            border: 1px solid #f4c025;
+            padding: 20px;
+            margin: 20px 0;
+            border-radius: 8px;
+        }
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            margin: 15px 0;
+        }
+        th, td {
+            padding: 12px;
+            text-align: left;
+            border: 1px solid #333;
+        }
+        th {
+            background: #1a1a1a;
+            color: #f4c025;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <img src="https://upload.wikimedia.org/wikipedia/commons/c/c3/Square_compasses.svg" alt="Logo Masónico" class="logo">
+        
+        <h1 style="text-align: center;">🏛️ INSTALACIÓN DEL SISTEMA</h1>
+        <p style="text-align: center; color: #888; margin-bottom: 30px;">
+            R:. L:. S:. CABALLEROS DE LOS ANDES Nro. 181
+        </p>
+
+        <div class="warning">
+            <strong>⚠️ IMPORTANTE:</strong> Este sistema requiere una base de datos MySQL. Sigue los pasos abaixo para completar la instalación.
+        </div>
+
+        <h2>📋 PASOS DE INSTALACIÓN</h2>
+
+        <div class="step">
+            <span class="step-number">PASO 1</span>
+            <h3>Abrir phpMyAdmin</h3>
+            <p>Accede a phpMyAdmin desde tu navegador:</p>
+            <div class="code-block">
+                <code><a href="http://localhost/phpmyadmin" target="_blank" style="color: #0f0;">http://localhost/phpmyadmin</a></code>
+            </div>
+            <p>O desde Laragon, haz clic en "Administrar" → "phpMyAdmin"</p>
+        </div>
+
+        <div class="step">
+            <span class="step-number">PASO 2</span>
+            <h3>Importar la Base de Datos</h3>
+            <p>En phpMyAdmin:</p>
+            <ol>
+                <li>Haz clic en la pestaña <strong>"Importar"</strong></li>
+                <li>Haz clic en <strong>"Seleccionar archivo"</strong></li>
+                <li>Navega a: <code>database/logia_caballeros_andes.sql</code></li>
+                <li>Haz clic en <strong>"Continuar"</strong> al final de la página</li>
+            </ol>
+            <div class="success">
+                ✅ Si todo sale bien, verás: "La importación se ha completado exitosamente"
+            </div>
+        </div>
+
+        <div class="step">
+            <span class="step-number">PASO 3</span>
+            <h3>Verificar la Instalación</h3>
+            <p>Visita la página de prueba de base de datos:</p>
+            <div class="code-block">
+                <code><a href="test-db.php" target="_blank" style="color: #0f0;">http://webmason.test/stitch_masonic_lodge_landing_page/test-db.php</a></code>
+            </div>
+            <p>Esta página verificará que la conexión funcione correctamente.</p>
+        </div>
+
+        <div class="step">
+            <span class="step-number">PASO 4</span>
+            <h3>Acceder al Sistema</h3>
+            <p>Una vez importada la base de datos, ya puedes usar el sistema:</p>
+            <a href="auth/login.php" class="button">🔐 IR AL LOGIN</a>
+        </div>
+
+        <h2>🔐 CREDENCIALES DE PRUEBA</h2>
+        
+        <div class="credentials">
+            <h3>Usuarios Disponibles</h3>
+            <table>
+                <tr>
+                    <th>Email</th>
+                    <th>Contraseña</th>
+                    <th>Grado</th>
+                </tr>
+                <tr>
+                    <td><code>admin@logia181.com</code></td>
+                    <td><code>Admin123!</code></td>
+                    <td>Maestro</td>
+                </tr>
+                <tr>
+                    <td><code>roberto@logia181.com</code></td>
+                    <td><code>Admin123!</code></td>
+                    <td>Compañero</td>
+                </tr>
+                <tr>
+                    <td><code>miguel@logia181.com</code></td>
+                    <td><code>Admin123!</code></td>
+                    <td>Aprendiz</td>
+                </tr>
+                <tr>
+                    <td><code>carlos@logia181.com</code></td>
+                    <td><code>Admin123!</code></td>
+                    <td>Maestro</td>
+                </tr>
+                <tr>
+                    <td><code>fernando@logia181.com</code></td>
+                    <td><code>Admin123!</code></td>
+                    <td>Compañero</td>
+                </tr>
+            </table>
+        </div>
+
+        <h2>🔧 SOLUCIÓN DE PROBLEMAS</h2>
+
+        <div class="step">
+            <h3>❌ Error: "Base de datos no existe"</h3>
+            <p>Debes importar el archivo SQL primero (ver PASO 2).</p>
+        </div>
+
+        <div class="step">
+            <h3>❌ Error: "Access denied for user 'root'"</h3>
+            <p>Verifica que MySQL esté corriendo en Laragon. Si cambiaste la contraseña de root, edita <code>config/config.php</code>:</p>
+            <div class="code-block"><code>define('DB_PASS', 'tu_contraseña');</code></div>
+        </div>
+
+        <div class="step">
+            <h3>❌ Error: "Can't connect to MySQL server"</h3>
+            <p>Reinicia MySQL desde Laragon: Click derecho en Laragon → Reiniciar todo.</p>
+        </div>
+
+        <h2>📚 DOCUMENTACIÓN ADICIONAL</h2>
+        
+        <p>Para más información, consulta el archivo <code>README.md</code> incluido en el paquete.</p>
+
+        <hr style="border-color: #333; margin: 40px 0;">
+        
+        <p style="text-align: center; color: #666; font-size: 12px;">
+            A.·. L.·. G.·. D.·. G.·. A.·. D.·. U.·.<br>
+            © 6024 R:. L:. S:. Caballeros de los Andes Nro. 181
+        </p>
+    </div>
+</body>
+</html>

@@ -1,0 +1,232 @@
+<!DOCTYPE html>
+
+<html class="dark" lang="es"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Logia Interactiva - Grado de Aprendiz</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Public+Sans:wght@300;400;500;600;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    colors: {
+                        "primary": "#f4c025",
+                        "background-light": "#000000",
+                        "background-dark": "#000000",
+                    },
+                    fontFamily: {
+                        "display": ["Manrope"]
+                    },
+                    borderRadius: {"DEFAULT": "0.25rem", "lg": "0.5rem", "xl": "0.75rem", "full": "9999px"},
+                },
+            },
+        }</script>
+<style>
+        .mosaic-grid {
+            background-color: #000000;
+            background-image: 
+                linear-gradient(to right, rgba(244, 192, 37, 0.05) 1px, transparent 1px),
+                linear-gradient(to bottom, rgba(244, 192, 37, 0.05) 1px, transparent 1px);
+            background-size: 40px 40px;
+        }
+        .sacro-glow {
+            box-shadow: 0 0 15px rgba(244, 192, 37, 0.1);
+            border: 1px solid rgba(244, 192, 37, 0.2);
+        }
+        .sacro-glow:hover {
+            box-shadow: 0 0 25px rgba(244, 192, 37, 0.4);
+            border-color: #f4c025;
+        }
+        .perspective-text {
+            text-shadow: 0 0 10px rgba(244, 192, 37, 0.5);
+        }
+        .no-scrollbar::-webkit-scrollbar {
+            display: none;
+        }
+        .no-scrollbar {
+            -ms-overflow-style: none;
+            scrollbar-width: none;
+        }
+    </style>
+</head>
+<body class="dark:bg-background-dark font-display text-slate-900 dark:text-slate-100 min-h-screen bg-black">
+<div class="relative flex h-auto min-h-screen w-full flex-col overflow-x-hidden">
+<!-- Top Navigation -->
+<header class="flex items-center justify-between whitespace-nowrap border-b border-solid border-primary/20 bg-background-dark/90 backdrop-blur-md px-6 md:px-10 py-3 sticky top-0 z-50">
+<div class="flex items-center gap-4 text-primary">
+<span class="material-symbols-outlined text-3xl">temple_hindu</span>
+<h2 class="text-slate-100 text-lg font-bold leading-tight tracking-tight">Logia Interactiva</h2>
+</div>
+<div class="flex flex-1 justify-end gap-8">
+<nav class="hidden md:flex items-center gap-9">
+<a class="text-slate-300 hover:text-primary text-sm font-medium transition-colors" href="#">Grados</a>
+<a class="text-slate-300 hover:text-primary text-sm font-medium transition-colors" href="#">Simbolismo</a>
+<a class="text-slate-300 hover:text-primary text-sm font-medium transition-colors" href="#">Biblioteca</a>
+</nav>
+<div class="flex gap-2">
+<button class="flex items-center justify-center rounded-xl h-10 w-10 bg-primary/10 text-primary border border-primary/20 hover:bg-primary/20 transition-all">
+<span class="material-symbols-outlined">notifications</span>
+</button>
+<button class="flex items-center justify-center rounded-xl h-10 w-10 bg-primary text-white hover:bg-primary/90 transition-all">
+<span class="material-symbols-outlined">account_circle</span>
+</button>
+</div>
+</div>
+</header>
+<main class="flex-1 flex flex-col md:flex-row">
+<!-- Sidebar Navigation -->
+<aside class="w-full md:w-64 border-r border-primary/10 bg-background-dark p-4 flex flex-col gap-6">
+<div class="flex items-center gap-3 p-3 bg-primary/5 rounded-xl border border-primary/10">
+<div class="size-10 rounded-full bg-primary/20 flex items-center justify-center text-primary border border-primary/30">
+<span class="material-symbols-outlined">architecture</span>
+</div>
+<div class="flex flex-col">
+<h1 class="text-slate-100 text-sm font-bold">Aprendiz</h1>
+<p class="text-primary text-xs font-medium uppercase tracking-widest">Grado I</p>
+</div>
+</div>
+<nav class="flex flex-col gap-1">
+<a class="flex items-center gap-3 px-3 py-2 text-slate-400 hover:text-primary hover:bg-primary/5 rounded-lg transition-all group" href="#">
+<span class="material-symbols-outlined group-hover:fill-1">home</span>
+<span class="text-sm font-medium">Cámara de Reflexiones</span>
+</a>
+<a class="flex items-center gap-3 px-3 py-2 bg-primary text-white rounded-lg transition-all" href="#">
+<span class="material-symbols-outlined fill-1">grid_view</span>
+<span class="text-sm font-medium">Cuadro de la Logia</span>
+</a>
+<a class="flex items-center gap-3 px-3 py-2 text-slate-400 hover:text-primary hover:bg-primary/5 rounded-lg transition-all group" href="#">
+<span class="material-symbols-outlined group-hover:fill-1">menu_book</span>
+<span class="text-sm font-medium">Catecismo</span>
+</a>
+<a class="flex items-center gap-3 px-3 py-2 text-slate-400 hover:text-primary hover:bg-primary/5 rounded-lg transition-all group" href="#">
+<span class="material-symbols-outlined group-hover:fill-1">settings</span>
+<span class="text-sm font-medium">Ajustes Ritualísticos</span>
+</a>
+</nav>
+<div class="mt-auto p-4 rounded-xl bg-gradient-to-br from-primary/20 to-transparent border border-primary/10">
+<p class="text-xs text-slate-400 leading-relaxed italic">"Del desbaste de la piedra bruta surge la perfección del espíritu."</p>
+</div>
+</aside>
+<!-- Interactive Board -->
+<section class="flex-1 relative mosaic-grid p-6 md:p-10 overflow-hidden">
+<!-- Decorative Elements -->
+<div class="absolute top-0 left-0 w-full h-32 bg-gradient-to-b from-background-dark to-transparent opacity-50"></div>
+<div class="max-w-6xl mx-auto space-y-8 relative z-10">
+<div class="flex flex-col gap-2">
+<h2 class="text-3xl md:text-4xl font-bold text-slate-100 tracking-tight">Cuadro de la Logia</h2>
+<p class="text-slate-400 max-w-2xl">Explora los símbolos fundamentales del primer grado. Pasa el cursor sobre cada elemento para revelar su significado esotérico.</p>
+</div>
+<!-- Category Tabs -->
+<div class="flex border-b border-primary/20 gap-8 overflow-x-auto no-scrollbar">
+<button class="flex flex-col items-center justify-center border-b-2 border-primary text-primary gap-1 pb-3 px-4 transition-all">
+<span class="material-symbols-outlined fill-1">light_mode</span>
+<span class="text-xs font-bold uppercase tracking-wider">Las Tres Luces</span>
+</button>
+<button class="flex flex-col items-center justify-center border-b-2 border-transparent text-slate-500 hover:text-primary gap-1 pb-3 px-4 transition-all">
+<span class="material-symbols-outlined">construction</span>
+<span class="text-xs font-bold uppercase tracking-wider">Herramientas</span>
+</button>
+<button class="flex flex-col items-center justify-center border-b-2 border-transparent text-slate-500 hover:text-primary gap-1 pb-3 px-4 transition-all">
+<span class="material-symbols-outlined">auto_awesome</span>
+<span class="text-xs font-bold uppercase tracking-wider">Misterios</span>
+</button>
+</div>
+<!-- The Three Great Lights Grid -->
+<div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+<!-- Volume of Sacred Law -->
+<div class="group relative bg-background-dark/60 rounded-xl overflow-hidden sacro-glow transition-all cursor-help aspect-[4/5] flex flex-col items-center justify-center p-8 text-center border border-primary/10">
+<div class="absolute inset-0 bg-gradient-to-t from-primary/20 via-transparent to-transparent opacity-0 group-hover:opacity-100 transition-opacity"></div>
+<span class="material-symbols-outlined text-7xl text-primary mb-6 transition-transform group-hover:scale-110">menu_book</span>
+<h3 class="text-xl font-bold text-slate-100 mb-2">Volumen de la Ley Sagrada</h3>
+<div class="absolute inset-0 p-8 flex items-center justify-center bg-background-dark/95 opacity-0 group-hover:opacity-100 transition-opacity backdrop-blur-sm">
+<p class="text-slate-200 text-sm leading-relaxed">Representa la Verdad Espiritual y el Código de Conducta. Es el faro que guía la voluntad del hombre hacia lo divino y lo trascendente.</p>
+</div>
+</div>
+<!-- The Square -->
+<div class="group relative bg-background-dark/60 rounded-xl overflow-hidden sacro-glow transition-all cursor-help aspect-[4/5] flex flex-col items-center justify-center p-8 text-center border border-primary/10">
+<div class="absolute inset-0 bg-gradient-to-t from-primary/20 via-transparent to-transparent opacity-0 group-hover:opacity-100 transition-opacity"></div>
+<span class="material-symbols-outlined text-7xl text-primary mb-6 transition-transform group-hover:scale-110">architecture</span>
+<h3 class="text-xl font-bold text-slate-100 mb-2">La Escuadra</h3>
+<div class="absolute inset-0 p-8 flex items-center justify-center bg-background-dark/95 opacity-0 group-hover:opacity-100 transition-opacity backdrop-blur-sm">
+<p class="text-slate-200 text-sm leading-relaxed">Símbolo de la rectitud moral y la justicia. Regula nuestras acciones para que se ajusten a la ley de la armonía universal.</p>
+</div>
+</div>
+<!-- The Compasses -->
+<div class="group relative bg-background-dark/60 rounded-xl overflow-hidden sacro-glow transition-all cursor-help aspect-[4/5] flex flex-col items-center justify-center p-8 text-center border border-primary/10">
+<div class="absolute inset-0 bg-gradient-to-t from-primary/20 via-transparent to-transparent opacity-0 group-hover:opacity-100 transition-opacity"></div>
+<span class="material-symbols-outlined text-7xl text-primary mb-6 transition-transform group-hover:scale-110">architecture</span>
+<h3 class="text-xl font-bold text-slate-100 mb-2">El Compás</h3>
+<div class="absolute inset-0 p-8 flex items-center justify-center bg-background-dark/95 opacity-0 group-hover:opacity-100 transition-opacity backdrop-blur-sm">
+<p class="text-slate-200 text-sm leading-relaxed">Representa la sabiduría y la moderación. Traza el círculo dentro del cual debemos mantener nuestros deseos y pasiones.</p>
+</div>
+</div>
+</div>
+<!-- Tools Section (Horizontal) -->
+<div class="bg-primary/5 rounded-2xl border border-primary/10 p-8">
+<div class="flex items-center gap-4 mb-8">
+<span class="material-symbols-outlined text-primary">handyman</span>
+<h3 class="text-2xl font-bold text-slate-100">Las Joyas del Aprendiz</h3>
+</div>
+<div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-8">
+<!-- Hammer -->
+<div class="flex gap-4 group cursor-help">
+<div class="size-14 rounded-xl bg-background-dark flex items-center justify-center text-primary sacro-glow shrink-0 transition-all group-hover:bg-primary group-hover:text-white">
+<span class="material-symbols-outlined text-3xl">humerus</span>
+</div>
+<div class="space-y-1">
+<h4 class="text-lg font-bold text-slate-100 group-hover:text-primary transition-colors">El Mazo</h4>
+<p class="text-slate-400 text-xs leading-normal opacity-0 group-hover:opacity-100 transition-opacity">Simboliza la fuerza de la voluntad encaminada a la acción. Elimina las asperezas de la ignorancia.</p>
+</div>
+</div>
+<!-- Chisel -->
+<div class="flex gap-4 group cursor-help">
+<div class="size-14 rounded-xl bg-background-dark flex items-center justify-center text-primary sacro-glow shrink-0 transition-all group-hover:bg-primary group-hover:text-white">
+<span class="material-symbols-outlined text-3xl">stylus</span>
+</div>
+<div class="space-y-1">
+<h4 class="text-lg font-bold text-slate-100 group-hover:text-primary transition-colors">El Cincel</h4>
+<p class="text-slate-400 text-xs leading-normal opacity-0 group-hover:opacity-100 transition-opacity">Representa la inteligencia y el discernimiento que dirigen la fuerza para modelar el carácter.</p>
+</div>
+</div>
+<!-- Ruler -->
+<div class="flex gap-4 group cursor-help">
+<div class="size-14 rounded-xl bg-background-dark flex items-center justify-center text-primary sacro-glow shrink-0 transition-all group-hover:bg-primary group-hover:text-white">
+<span class="material-symbols-outlined text-3xl">straighten</span>
+</div>
+<div class="space-y-1">
+<h4 class="text-lg font-bold text-slate-100 group-hover:text-primary transition-colors">La Regla de 24"</h4>
+<p class="text-slate-400 text-xs leading-normal opacity-0 group-hover:opacity-100 transition-opacity">Símbolo de la organización del tiempo y la disciplina. Divide la jornada entre trabajo, descanso y meditación.</p>
+</div>
+</div>
+</div>
+</div>
+<!-- Interactive Map/Orientation -->
+<div class="relative h-[300px] rounded-2xl overflow-hidden border border-primary/10 bg-background-dark flex items-center justify-center group">
+<div class="absolute inset-0 opacity-20 grayscale hover:grayscale-0 transition-all duration-700 bg-[url('https://placeholder.pics/svg/1200x600/221610/ec5b13')] bg-cover bg-center" data-alt="Stylized map showing symbolic orientations of the temple" data-location="Orient of the Lodge" style=""></div>
+<div class="absolute inset-0 bg-gradient-to-t from-background-dark via-transparent to-background-dark"></div>
+<div class="relative z-10 text-center space-y-4 px-6">
+<span class="material-symbols-outlined text-6xl text-primary animate-pulse">compass_calibration</span>
+<h3 class="text-2xl font-bold text-slate-100 uppercase tracking-[0.3em]">Orientación del Templo</h3>
+<p class="text-slate-400 text-sm max-w-md mx-auto italic">Del Occidente hacia el Oriente, del Septentrión hacia el Mediodía, la Logia es un microcosmos del Universo.</p>
+</div>
+</div>
+</div>
+</section>
+</main>
+<!-- Footer Info -->
+<footer class="bg-background-dark border-t border-primary/10 px-10 py-6 flex flex-col md:flex-row justify-between items-center gap-4">
+<div class="flex items-center gap-2 text-slate-500 text-xs uppercase tracking-widest font-bold">
+<span class="material-symbols-outlined text-sm">copyright</span>
+                Logia Interactiva · Grado de Aprendiz · MDXXIV
+            </div>
+<div class="flex gap-6">
+<a class="text-slate-500 hover:text-primary transition-colors text-xs font-bold uppercase" href="#">Privacidad</a>
+<a class="text-slate-500 hover:text-primary transition-colors text-xs font-bold uppercase" href="#">Manual de Uso</a>
+<a class="text-slate-500 hover:text-primary transition-colors text-xs font-bold uppercase" href="#">Soporte Ritual</a>
+</div>
+</footer>
+</div>
+</body></html>

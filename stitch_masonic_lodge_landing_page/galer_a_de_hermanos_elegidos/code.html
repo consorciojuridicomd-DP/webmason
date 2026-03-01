@@ -1,0 +1,178 @@
+<!DOCTYPE html>
+
+<html class="dark" lang="es"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@200;400;700;800&amp;family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    colors: {
+                        "primary": "#f4c025",
+                        "background-light": "#f8f8f5",
+                        "background-dark": "#121008",
+                    },
+                    fontFamily: {
+                        "display": ["Manrope", "sans-serif"]
+                    },
+                    borderRadius: {"DEFAULT": "0.125rem", "lg": "0.25rem", "xl": "0.5rem", "full": "0.75rem"},
+                },
+            },
+        }
+    </script>
+<style>
+        .neon-border {
+            box-shadow: 0 0 10px rgba(244, 192, 37, 0.3), inset 0 0 5px rgba(244, 192, 37, 0.2);
+            border: 1px solid rgba(244, 192, 37, 0.5);
+        }
+        .mystic-gradient {
+            background: linear-gradient(180deg, rgba(18, 16, 8, 0) 0%, rgba(18, 16, 8, 0.9) 80%, #121008 100%);
+        }
+    </style>
+</head>
+<body class="bg-background-light dark:bg-background-dark font-display text-slate-900 dark:text-slate-100 min-h-screen">
+<div class="relative flex flex-col min-h-screen w-full overflow-x-hidden">
+<header class="flex items-center justify-between border-b border-primary/20 px-6 py-4 lg:px-20 bg-background-dark/80 backdrop-blur-md sticky top-0 z-50">
+<div class="flex items-center gap-4">
+<div class="size-10 flex items-center justify-center">
+<img alt="Logo Logia Mística futurista" class="h-full w-auto object-contain" data-alt="Logotipo de la logia mística en color oro" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCQv_DS0afZXxMJqufSfdCmKFUuY-LCGcEGZDeLELzyGOCPw4dnzYYjHXZy_283FsXe96MDjmymRzAEqGsFT4kTmgL790G1kWLk6QlkrebftXk0a2oJGFf-uwDJbhqaaGs12mkqKhZ73QXKVgRD8Buj3YHSZmX4HEZHX0gaDI4hCQo7AnD9zGnhTQC44tv8N6qHNcQ4b1q-D83KA5OdanTZO5i7nnQvL6am_mQVvR3GgXi_FHSoJA3I5VEtlyG2mAKvx5Msi-_fNx4"/>
+</div>
+<div class="flex flex-col">
+<h2 class="text-primary text-xl font-extrabold leading-tight tracking-tight uppercase italic">Logia Mística</h2>
+<span class="text-[10px] text-primary/60 tracking-[0.2em] uppercase">Misticismo Futurista</span>
+</div>
+</div>
+<nav class="hidden md:flex items-center gap-8 text-sm font-bold uppercase tracking-widest">
+<a class="text-primary hover:text-white transition-colors" href="#">Inicio</a>
+<a class="text-slate-400 hover:text-primary transition-colors" href="#">La Columna</a>
+<a class="text-slate-400 hover:text-primary transition-colors" href="#">Rituales</a>
+<a class="text-slate-400 hover:text-primary transition-colors" href="#">Archivo</a>
+</nav>
+<button class="flex items-center justify-center rounded-full size-10 bg-primary/10 border border-primary/30 text-primary hover:bg-primary hover:text-background-dark transition-all">
+<span class="material-symbols-outlined">menu</span>
+</button>
+</header>
+<main class="flex-1 flex flex-col">
+<section class="px-6 py-12 lg:px-20">
+<div class="max-w-7xl mx-auto">
+<div class="flex flex-col gap-2 mb-12 border-l-4 border-primary pl-6">
+<h1 class="text-slate-100 text-5xl md:text-6xl font-black leading-tight tracking-tighter uppercase italic">
+                            Hermanos de la <span class="text-primary">Columna</span>
+</h1>
+<p class="text-primary/60 text-lg font-light tracking-wide max-w-2xl">
+                            Galería Solemne de Miembros Electos. Retratos capturados en la confluencia de la tradición antigua y la visión cibernética.
+                        </p>
+</div>
+<div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4 gap-6">
+<div class="group relative aspect-[3/4] overflow-hidden rounded-lg neon-border bg-black">
+<div class="absolute inset-0 bg-cover bg-center transition-transform duration-700 group-hover:scale-110" data-alt="Retrato de Gran Maestro con mandil simbólico y luz neón oro" style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuBqzUMK-c9O1zCj7sHgtuTilb-FFktSbnoCpEgrRYDHb686PMySy5y8GVqtwkmdkD_HmalrB-SFL8PHLJc89q8zKs4p2RqY8K5y3rVJyGwglZ6kUk55j1-PUjr2Xm26klLdDezaBCajlOGFYqFzGOfPib7lVly3bS9YTOr9mQrCPq3_ewsbqr5VrHL0dXxO-F1i-tMAE6-73QsM96-E5UzS_y8MSpXb6TA2EPUWymqPKD1njP0uqLnpYeW7uQcfRZC73W1ttgUOhvg');"></div>
+<div class="absolute inset-0 mystic-gradient"></div>
+<div class="absolute bottom-0 p-6 flex flex-col gap-1">
+<span class="text-primary text-[10px] uppercase tracking-[0.3em] font-bold">Grado 33</span>
+<h3 class="text-white text-xl font-bold leading-tight">Gran Maestro Sol Invictus</h3>
+<p class="text-primary/70 text-xs italic">Portador del Mandil Sagrado</p>
+</div>
+</div>
+<div class="group relative aspect-[3/4] overflow-hidden rounded-lg neon-border bg-black">
+<div class="absolute inset-0 bg-cover bg-center transition-transform duration-700 group-hover:scale-110" data-alt="Venerable Maestro en entorno místico futurista con banda dorada" style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuBVHxebc9jcYkQvgvJmpgXuZuPAOYiVXkccXHXP3op99td_fwMpHaE7bi8xiO70irApE9DOJx7v2aEJdu5AMPHNjimEX-v6ee2hmvG1F5tiPEv0jp3kdeuz_V459ZmktnY2IQhVbsp6lgQjab5gRRfBSIPt8CbpzgwHLuQj2_g6QyewoIptMNgX_BDjw196XMzk6EmrSxEfNEQ5Fej4dRzLTbWmwFHr8F4XT8PtD08A0rl61-riX901Id9549ymmtEsr-tj4XCLE5k');"></div>
+<div class="absolute inset-0 mystic-gradient"></div>
+<div class="absolute bottom-0 p-6 flex flex-col gap-1">
+<span class="text-primary text-[10px] uppercase tracking-[0.3em] font-bold">Electo</span>
+<h3 class="text-white text-xl font-bold leading-tight">Venerable Maestro Orion</h3>
+<p class="text-primary/70 text-xs italic">Guía de la Logia Neón</p>
+</div>
+</div>
+<div class="group relative aspect-[3/4] overflow-hidden rounded-lg neon-border bg-black">
+<div class="absolute inset-0 bg-cover bg-center transition-transform duration-700 group-hover:scale-110" data-alt="Primer Vigilante con simbología masónica futurista" style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuChcHAWMJb5NQY0titHmdUL8R7y1pMh71odgz4yGMDB7sq3oK8u9hVTLHn4U7Vrojk470x0OwYlcOYO1I45RDryz-X49TgcC__Lo9cx5gd1Pnp4iClpV3MjVJKRrEJgcX27K_0AcPfo7lPkFEacXJHevT-vn2Ocb-WgghB8R5WoCHtG8fhaHViBCz2c-MGHPwk8amdRpRpvCefMO6Q8XKK4V1QhOAtUtu9pSbHR1dDPLv-BEXPNX-zNS4ZZ_Ac8zv9P6m5Zgz0tNvg');"></div>
+<div class="absolute inset-0 mystic-gradient"></div>
+<div class="absolute bottom-0 p-6 flex flex-col gap-1">
+<span class="text-primary text-[10px] uppercase tracking-[0.3em] font-bold">Columna J</span>
+<h3 class="text-white text-xl font-bold leading-tight">Primer Vigilante Aethelgard</h3>
+<p class="text-primary/70 text-xs italic">Guardián de la Fuerza</p>
+</div>
+</div>
+<div class="group relative aspect-[3/4] overflow-hidden rounded-lg neon-border bg-black">
+<div class="absolute inset-0 bg-cover bg-center transition-transform duration-700 group-hover:scale-110" data-alt="Segundo Vigilante con banda ritual y detalles dorados" style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuBswq-LMnaxUcU79FYKoXcfY05U18LGHqfzeJzSKtTZMPeUH7ITXWwZK-r9fp01BpA2aQ6-KUxcDyiAhw9i8O6yReW619g6w690O99bKvToiI0VuHCvlG7dq-24F-0_EJMDphuTr6DjIwp1BcL1jgKGgj8AupL6AiAAHXEcEbA--vyBdNGnDprBNhN7MIRE5Stu-lF6IItYScv9BF0X-ETbHZ-mCUTYuLhZScwLHJ8s6gmZl0fVdaxIOZvd8mfv0JcJB-xx5MXTMsI');"></div>
+<div class="absolute inset-0 mystic-gradient"></div>
+<div class="absolute bottom-0 p-6 flex flex-col gap-1">
+<span class="text-primary text-[10px] uppercase tracking-[0.3em] font-bold">Columna B</span>
+<h3 class="text-white text-xl font-bold leading-tight">Segundo Vigilante Helios</h3>
+<p class="text-primary/70 text-xs italic">Custodio de la Belleza</p>
+</div>
+</div>
+<div class="group relative aspect-[3/4] overflow-hidden rounded-lg neon-border bg-black">
+<div class="absolute inset-0 bg-cover bg-center transition-transform duration-700 group-hover:scale-110" data-alt="Secretario de la Logia con pergaminos digitales" style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuCxmb4o8Z12_-z0MQ0v_JVaH8dRfvGvc8JRgsEeiE2NE87WdojuTi8tpLy4liYd06_oyHhO3uZmUHP9KkLr8oi9cASXvFuh_gmMUp1CoaXCdXwPKeFboscVuRZZE5tTOh343b_8AkVg8Dl0k9wtBkGRuDbE1ZTRXWxB9EKtf-9tEqQlcEhgpb3AaeLGiO9O3C7xL3acxbEU2R26hJRTGmEjEc5Ig6FjiluUQDwZ8Q2a1ToPeqlx0GL-SE2swcKTixC84XLaLc6F7Io');"></div>
+<div class="absolute inset-0 mystic-gradient"></div>
+<div class="absolute bottom-0 p-6 flex flex-col gap-1">
+<span class="text-primary text-[10px] uppercase tracking-[0.3em] font-bold">Archivos</span>
+<h3 class="text-white text-xl font-bold leading-tight">Secretario Thoth-01</h3>
+<p class="text-primary/70 text-xs italic">Escriba de la Eternidad</p>
+</div>
+</div>
+<div class="group relative aspect-[3/4] overflow-hidden rounded-lg neon-border bg-black">
+<div class="absolute inset-0 bg-cover bg-center transition-transform duration-700 group-hover:scale-110" data-alt="Tesorero de la Columna con símbolos de prosperidad neón" style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuAOCQo9oP1T34x4eIXmCc36bBDl70yWDkuxwdlnLRm8cYzXRUOrq4sVZKGy22GtZxlPgWuxI0WhehCrK1vccyqrytGXeA8dBNfdbfWne6WFzSC0294ikvKml29vpkmOWeuJxsXAX7cNJUf5Bw-kKQxtZCVtzY-7l0TNLvuOoJd5gnIVWoQ1URORymaPe7ya3BMOPHaHt1X0hK2QrLrSJXW3unPlN4TdMtgitL13QCPFUPDSw05tpCo1J3OEjyAc4pXjvgrV_iVyCG4');"></div>
+<div class="absolute inset-0 mystic-gradient"></div>
+<div class="absolute bottom-0 p-6 flex flex-col gap-1">
+<span class="text-primary text-[10px] uppercase tracking-[0.3em] font-bold">Cámara de Oro</span>
+<h3 class="text-white text-xl font-bold leading-tight">Tesorero Midas V</h3>
+<p class="text-primary/70 text-xs italic">Administrador de la Luz</p>
+</div>
+</div>
+<div class="group relative aspect-[3/4] overflow-hidden rounded-lg neon-border bg-black">
+<div class="absolute inset-0 bg-cover bg-center transition-transform duration-700 group-hover:scale-110" data-alt="Orador de la Logia en pose solemne" style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuDwkkWRIWGGJPvuxSLZW0mYfNGowepri6_J6zkrIKhOhxwdQ0U2Q6-RYywCNzDOMK63lA2GloB_RlkhUB0fC-CRUMeTwgVsdNjQjjUyjqNfkYu7YqH1ByCUZVbEnyZIdmuQtitol9dRCOrhVnsevwBF_xoI4HCLYZ8_Sw9JDsvCsfgd2xmHv-JMqYTAijZiBLAktKecmRQlZLWmVqQFzet2Gk6MqeKvKaEsIaz3cNXUI1v6nwmqMNmY2L5cWVaeXumP8ZEXOIhLBLQ');"></div>
+<div class="absolute inset-0 mystic-gradient"></div>
+<div class="absolute bottom-0 p-6 flex flex-col gap-1">
+<span class="text-primary text-[10px] uppercase tracking-[0.3em] font-bold">Ley</span>
+<h3 class="text-white text-xl font-bold leading-tight">Orador Justiniano</h3>
+<p class="text-primary/70 text-xs italic">Voz de la Sabiduría Antigua</p>
+</div>
+</div>
+<div class="group relative aspect-[3/4] overflow-hidden rounded-lg neon-border bg-black">
+<div class="absolute inset-0 bg-cover bg-center transition-transform duration-700 group-hover:scale-110" data-alt="Maestro de Ceremonias con báculo futurista" style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuBNDLFmttqHFvsN9xPZhbSqBJmomfNkKUnZ_R9jH8RSg2nW8T8jCbXME3j4S7FkkA1MeZSitffm1wsspMMpBHZJmPHJJ8aqUhVaR0NJW_gjC_rkJh6VjXhwsyTEq2h6bHtOHUw3zUM3hj6rp4fGV_mDXYFHDHdIshvheE82kAaMRdg3JBTt2VwrTDtaJtryrHXYBDQWNJe6Y9roirUF-4y04T7tVVVVi5_AKRScMdKzY0M5FFIFQGPblgTU68dYtsRsLA4zuNwhFUo');"></div>
+<div class="absolute inset-0 mystic-gradient"></div>
+<div class="absolute bottom-0 p-6 flex flex-col gap-1">
+<span class="text-primary text-[10px] uppercase tracking-[0.3em] font-bold">Rito</span>
+<h3 class="text-white text-xl font-bold leading-tight">Experto Ritualista</h3>
+<p class="text-primary/70 text-xs italic">Arquitecto del Espacio Sagrado</p>
+</div>
+</div>
+</div>
+</div>
+</section>
+<section class="px-6 py-12 lg:px-20 bg-primary/5">
+<div class="max-w-7xl mx-auto flex flex-col items-center text-center gap-6">
+<h2 class="text-primary text-3xl font-bold italic uppercase tracking-tighter">El Círculo Interno</h2>
+<div class="w-24 h-px bg-primary/40"></div>
+<p class="text-slate-400 max-w-xl text-sm leading-relaxed">
+                        Aquellos cuyos nombres están grabados en los archivos de luz. El acceso a los perfiles completos requiere la llave criptográfica de nivel 3.
+                    </p>
+<div class="flex gap-4">
+<button class="bg-primary text-background-dark font-black px-8 py-3 uppercase tracking-widest text-xs rounded hover:shadow-[0_0_20px_rgba(244,192,37,0.5)] transition-all">
+                            Acceso Iniciados
+                        </button>
+<button class="border border-primary text-primary font-black px-8 py-3 uppercase tracking-widest text-xs rounded hover:bg-primary/10 transition-all">
+                            Solicitar Admisión
+                        </button>
+</div>
+</div>
+</section>
+</main>
+<footer class="px-6 py-10 lg:px-20 border-t border-primary/10 bg-background-dark">
+<div class="max-w-7xl mx-auto flex flex-col md:flex-row justify-between items-center gap-6">
+<div class="flex items-center gap-3">
+<img alt="Logo pie de página" class="size-6 opacity-50" data-alt="Miniatura logo Logia Mística" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBuzzWOJgwAXuAuArHjpdAI3D67QLUOGaKzPooPk2wScGMP8GhQac7xaxO9pVAoqhhoHLL6nsRMsZ6TC52OLDY_gP7wtWu2w2ixeXvAg1HulNoJ5YnFfIP1fO-9JnG39KVGNyG4NT1AFQFeB_zjJNL5eG-yEdk8XQiaOk2iY50BIYOBW9W6esmpyR1hgqugtlUn9X1n98f0fsX8fgn6nD_8B6mO8TepJlTYKQprcC8qhrO5QuTNv7hW3bUZ9Xci7r1yoeKhh8G4v88"/>
+<p class="text-primary/40 text-[10px] uppercase tracking-widest italic">© 2024 Logia Mística - Hacia la Luz Cibernética</p>
+</div>
+<div class="flex gap-6">
+<span class="material-symbols-outlined text-primary/40 hover:text-primary cursor-pointer transition-colors">hub</span>
+<span class="material-symbols-outlined text-primary/40 hover:text-primary cursor-pointer transition-colors">security</span>
+<span class="material-symbols-outlined text-primary/40 hover:text-primary cursor-pointer transition-colors">visibility_off</span>
+</div>
+</div>
+</footer>
+</div>
+</body></html>

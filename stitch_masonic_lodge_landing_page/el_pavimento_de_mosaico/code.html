@@ -1,0 +1,175 @@
+<!DOCTYPE html>
+
+<html class="dark" lang="es"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@300;400;600;700;800&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            colors: {
+              "primary": "#f4c025",
+              "background-light": "#f8f8f5",
+              "background-dark": "#000000",
+            },
+            fontFamily: {
+              "display": ["Manrope", "sans-serif"]
+            },
+            borderRadius: {"DEFAULT": "0.125rem", "lg": "0.25rem", "xl": "0.5rem", "full": "0.75rem"},
+          },
+        },
+      }
+    </script>
+<style>
+        .neon-gold-glow {
+            box-shadow: 0 0 15px rgba(244, 192, 37, 0.4);
+            border: 1px solid rgba(244, 192, 37, 0.6);
+        }
+        .perspective-grid {
+            perspective: 1000px;
+            background-image: 
+                linear-gradient(45deg, #111 25%, transparent 25%), 
+                linear-gradient(-45deg, #111 25%, transparent 25%), 
+                linear-gradient(45deg, transparent 75%, #111 75%), 
+                linear-gradient(-45deg, transparent 75%, #111 75%);
+            background-size: 60px 60px;
+            background-position: 0 0, 0 30px, 30px 30px, 30px 0;
+            background-color: #eee;
+            transform: rotateX(60deg) scale(2);
+            opacity: 0.2;
+        }
+        .text-glow {
+            text-shadow: 0 0 10px rgba(244, 192, 37, 0.8);
+        }
+    </style>
+</head>
+<body class="bg-background-dark text-slate-100 font-display selection:bg-primary/30">
+<div class="relative flex min-h-screen w-full flex-col overflow-x-hidden">
+<!-- Navigation -->
+<header class="flex items-center justify-between border-b border-primary/20 bg-background-dark/80 backdrop-blur-md px-6 md:px-20 py-4 sticky top-0 z-50">
+<div class="flex items-center gap-3">
+<div class="size-8 text-primary">
+<img alt="Logo masónico sutil dorado" class="w-full h-full object-contain" data-alt="Logotipo masónico minimalista en color oro" src="https://lh3.googleusercontent.com/aida-public/AB6AXuB0umbXTLvChFXjz5UVoIV1VkUCI28RHUe7gxHInVDNUkMiBGGL9fScxVN1WylBeYAkTyiRDGwd32gXoQC4P8nU7Lvprluya6WsDZpB504yC6IjUAovatuCzVoPEkAhb_6__eto5Q-TiWSXab5gkPUfVaBmPOJEWc4HtWDwAcZ1mgHm76hDwwYqSFrXJWHwi3hB8AdwhHOcfAbxydwbkXe17nb4FSYbeMixHm5Np0GxB4mvB8Wg58dEqPDLAkfgzqw3r3ttzajGpFI"/>
+</div>
+<h2 class="text-primary text-xl font-bold tracking-widest uppercase">Logia Masónica</h2>
+</div>
+<div class="flex items-center gap-6">
+<nav class="hidden md:flex gap-8 text-sm font-semibold uppercase tracking-widest">
+<a class="hover:text-primary transition-colors" href="#">Iniciación</a>
+<a class="text-primary border-b border-primary" href="#">Simbolismo</a>
+<a class="hover:text-primary transition-colors" href="#">Taller</a>
+</nav>
+<button class="bg-primary/10 border border-primary/30 p-2 rounded-lg text-primary hover:bg-primary/20 transition-all">
+<span class="material-symbols-outlined">menu</span>
+</button>
+</div>
+</header>
+<main class="flex-1 flex flex-col">
+<!-- Hero Visual Section -->
+<section class="relative h-[60vh] flex items-center justify-center overflow-hidden bg-gradient-to-b from-black via-zinc-900 to-black">
+<div class="absolute inset-0 z-0 flex items-center justify-center pointer-events-none">
+<div class="perspective-grid w-full h-full"></div>
+</div>
+<div class="relative z-10 text-center px-4 max-w-4xl">
+<span class="text-primary text-sm font-bold tracking-[0.3em] uppercase mb-4 block">Misterio de la Logia</span>
+<h1 class="text-slate-100 text-5xl md:text-7xl font-extrabold tracking-tighter mb-6 text-glow">
+                        PAVIMENTO DE <br/>
+<span class="text-primary">MOSAICO</span>
+</h1>
+<div class="w-24 h-1 bg-primary mx-auto rounded-full shadow-[0_0_10px_#f4c025]"></div>
+</div>
+</section>
+<!-- Content Section -->
+<section class="px-6 py-20 max-w-5xl mx-auto">
+<div class="grid md:grid-cols-2 gap-16 items-center">
+<div class="space-y-8">
+<div>
+<h2 class="text-primary text-3xl font-bold mb-4">Dualidad Sagrada</h2>
+<p class="text-slate-300 leading-relaxed text-lg">
+                                El Pavimento de Mosaico representa la <strong>Armonía de los Opuestos</strong>: la eterna interacción entre la luz y la oscuridad, la alegría y el dolor, la vida y la muerte. No es una lucha, sino un equilibrio necesario para la existencia.
+                            </p>
+</div>
+<div class="border-l-2 border-primary/40 pl-6 space-y-4">
+<p class="text-slate-400 italic">
+                                "En el ajedrez de la existencia, cada paso del iniciado es un acto de equilibrio entre lo consciente y lo inconsciente."
+                            </p>
+<span class="text-primary font-bold tracking-widest text-xs uppercase italic">— El Camino del Iniciado</span>
+</div>
+</div>
+<div class="grid grid-cols-2 gap-4">
+<div class="bg-zinc-900/50 p-8 rounded-xl neon-gold-glow flex flex-col items-center justify-center text-center gap-4">
+<span class="material-symbols-outlined text-primary text-4xl">light_mode</span>
+<h3 class="font-bold text-white uppercase tracking-wider text-sm">Luz y Vida</h3>
+</div>
+<div class="bg-zinc-900/50 p-8 rounded-xl border border-white/5 flex flex-col items-center justify-center text-center gap-4">
+<span class="material-symbols-outlined text-slate-500 text-4xl">dark_mode</span>
+<h3 class="font-bold text-slate-400 uppercase tracking-wider text-sm">Sombra y Muerte</h3>
+</div>
+<div class="bg-zinc-900/50 p-8 rounded-xl border border-white/5 flex flex-col items-center justify-center text-center gap-4 col-span-2">
+<span class="material-symbols-outlined text-primary text-4xl">balance</span>
+<h4 class="font-bold text-white uppercase tracking-wider text-sm">Equilibrio Universal</h4>
+</div>
+</div>
+</div>
+</section>
+<!-- Cards / Modules -->
+<section class="bg-zinc-950 py-20 px-6">
+<div class="max-w-6xl mx-auto">
+<div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+<div class="group relative overflow-hidden rounded-xl bg-zinc-900 aspect-[4/5]">
+<div class="absolute inset-0 bg-cover bg-center transition-transform duration-700 group-hover:scale-110 opacity-40" data-alt="Textura geométrica abstracta en blanco y negro" style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuBSxwaMyW320vCN6Z4B0AP8TVL9olhSIQA3UbXbHVdhhsUW5RfTIShIoJj-rm3TwViGuqKqNd9EJzJdWAg5Pww8l-kqoMxqsBiwAvaHqNcGE5jYgbKAvy8YGUahHP7Mj0rVSlGIu3Wc_9-qc8ZdBeKQAXI8z6VW8QbMEpa_EyTVnEZUesyINPgOZBPHXtjDV0WguZcUxOyS_hZ8qYW3HBfuz0hCkJixCryirTkl6MPWxD0e6UFrV3e7Wd64bCwqUa4wfkhSf0IlwVg')"></div>
+<div class="absolute inset-0 bg-gradient-to-t from-black via-black/20 to-transparent"></div>
+<div class="absolute bottom-0 p-8">
+<h3 class="text-primary font-bold text-xl mb-2">Simbolismo Geométrico</h3>
+<p class="text-slate-400 text-sm">La precisión de los cuadros refleja la rectitud del espíritu frente a la incertidumbre.</p>
+</div>
+</div>
+<div class="group relative overflow-hidden rounded-xl bg-zinc-900 aspect-[4/5] neon-gold-glow">
+<div class="absolute inset-0 bg-cover bg-center transition-transform duration-700 group-hover:scale-110 opacity-40" data-alt="Patrón de mármol futurista con líneas doradas" style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuBISvMPObvqFNTRVTJdp_Ih8khpVTztpOvQsoh9ozxRM8Cakg7hk4TOBCTwelY_mhstzT8zg1AgMjjJu0dEYClMb205HEZpoUBJmeEdU4_UkQ2MSes7hWeGlU_4pBHAQ3IQi7JTO5IGlWRXhKnE5mI5uo3SOwuKtt0QVPUXXTkwrPrOK1K-id6A8HvZlthvA-4SMgbjdfImnzlSAMl-urapdJaYjnqaQTV_4INZtJ2LKKUv1cG5A4oHuOQk2Fv8drFJl38vhE0GDqo')"></div>
+<div class="absolute inset-0 bg-gradient-to-t from-black via-black/20 to-transparent"></div>
+<div class="absolute bottom-0 p-8">
+<h3 class="text-primary font-bold text-xl mb-2">Paso del Aprendiz</h3>
+<p class="text-slate-400 text-sm">El primer contacto con la realidad dual del mundo profano y el sagrado.</p>
+</div>
+</div>
+<div class="group relative overflow-hidden rounded-xl bg-zinc-900 aspect-[4/5]">
+<div class="absolute inset-0 bg-cover bg-center transition-transform duration-700 group-hover:scale-110 opacity-40" data-alt="Nebulosa cósmica oscura con destellos dorados" style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuAPwQV30PtEerlec_z--p2zCJ-2PvSAAsIgkuuXI0iRp60r5ismkYRz4z_zmDyJL4f-oqAUbsBXaEMOcYuOJ4aXbYuVMPa63RQuoIvHJ2IpUwU_XgksvMo2E2-KNjsR3iScLqdbzBvNl70_RFVAbUEmVGKuFSD6-W-KHu0iK8fwyl9zCpsOReTsGs-Ivyo3jIwp5QdayqQNoweK9wxbx9IT6W4RHmNZ66fcmGNJ-nUdroV8Zs2vL2jDBjwYkBPNo3fVnLDhYMZBGeY')"></div>
+<div class="absolute inset-0 bg-gradient-to-t from-black via-black/20 to-transparent"></div>
+<div class="absolute bottom-0 p-8">
+<h3 class="text-primary font-bold text-xl mb-2">Unidad Final</h3>
+<p class="text-slate-400 text-sm">Trascender la dualidad para alcanzar la Gnosis y el conocimiento puro.</p>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- Interactive Call to Action -->
+<section class="py-24 text-center px-6">
+<div class="max-w-2xl mx-auto space-y-10">
+<h2 class="text-slate-100 text-4xl font-extrabold tracking-tight">¿Estás listo para recorrer el camino?</h2>
+<p class="text-slate-400 text-lg">Únete a la fraternidad y descubre los secretos que aguardan bajo el pavimento.</p>
+<div class="flex flex-col sm:flex-row gap-4 justify-center">
+<button class="bg-primary hover:bg-primary/80 text-black font-bold py-4 px-10 rounded-lg transition-all transform hover:scale-105 uppercase tracking-widest text-sm">
+                            Solicitar Iniciación
+                        </button>
+<button class="bg-transparent border border-primary/40 text-primary hover:bg-primary/10 font-bold py-4 px-10 rounded-lg transition-all uppercase tracking-widest text-sm">
+                            Saber Más
+                        </button>
+</div>
+</div>
+</section>
+</main>
+<!-- Footer -->
+<footer class="border-t border-primary/10 py-12 px-6 bg-black text-center">
+<div class="flex flex-col items-center gap-6">
+<img alt="Logo sutil" class="size-12 opacity-50 grayscale hover:grayscale-0 transition-all" data-alt="Sello masónico dorado sutil" src="https://lh3.googleusercontent.com/aida-public/AB6AXuA79DbCQ0kWHh1XH-prHy2D7LHHrVsEg0gYRpia9VsH1x1V1XX1GnNDUJib21j0PBel86-mLFAbwHldUC1RimI-Oxd1zVCyW6V2HBnuafYvEe_twxk6ClIkBIlzX_V9JLlH6UQXLnRlI08HSUPAwofcRL1iONjPZUO8l2IVOi-IV5nDzyUVeefOd1ou653i15FsIQNdekewRjRTKloI0PW0A7U7YSJHvybPLD93i3_Rr14sLtQuyVSXDePJv2PcalejpwTMQq7stxU"/>
+<p class="text-slate-500 text-xs tracking-[0.4em] uppercase">S.·. F.·. U.·. — 2024 Logia Masónica del Siglo XXI</p>
+</div>
+</footer>
+</div>
+</body></html>

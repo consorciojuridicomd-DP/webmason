@@ -1,0 +1,199 @@
+<!DOCTYPE html>
+
+<html class="dark" lang="es"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@200;400;700;800&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            colors: {
+              "primary": "#f4c025", // Oro Neón
+              "background-light": "#0a0a0a",
+              "background-dark": "#000000",
+            },
+            fontFamily: {
+              "display": ["Manrope", "sans-serif"]
+            },
+            borderRadius: {"DEFAULT": "0.125rem", "lg": "0.25rem", "xl": "0.5rem", "full": "0.75rem"},
+          },
+        },
+      }
+    </script>
+<style>
+        .neon-glow {
+            text-shadow: 0 0 10px rgba(244, 192, 37, 0.5), 0 0 20px rgba(244, 192, 37, 0.3);
+        }
+        .border-neon {
+            border: 1px solid rgba(244, 192, 37, 0.4);
+            box-shadow: 0 0 15px rgba(244, 192, 37, 0.1);
+        }
+        .bg-mystic-gradient {
+            background: linear-gradient(180deg, rgba(0,0,0,1) 0%, rgba(20,18,10,1) 100%);
+        }
+    </style>
+</head>
+<body class="bg-background-dark font-display text-slate-100 selection:bg-primary selection:text-black">
+<div class="relative flex min-h-screen w-full flex-col bg-mystic-gradient overflow-x-hidden">
+<div class="layout-container flex h-full grow flex-col">
+<!-- Top Navigation -->
+<header class="flex items-center justify-between whitespace-nowrap border-b border-primary/20 px-6 md:px-20 py-4 backdrop-blur-md sticky top-0 z-50 bg-black/80">
+<div class="flex items-center gap-4 text-primary">
+<div class="size-10 flex items-center justify-center">
+<img alt="Logo Logia Caballero de los Andes" class="w-full h-full object-contain filter drop-shadow-[0_0_8px_rgba(244,192,37,0.6)]" data-alt="Emblema masónico dorado con escuadra y compás místico" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCxuOZcWSBQKtOIvAfIaLZa328kxvIPmeB0HkQRp1o0wXNQHPzKxAt5cNzJfJzSVvEfagjbXQsxeclAzmEN_4YkY45meM8bzbcLrEVSs8DPQnW0ha89q5MYQee9FwyobDemtvsv726YjHs_OPyW3F0WuPQRX5GW4tegh201JtHHnLi7rWYiaeyaxswR1Fp1I1bbrJk4dPC13EPmt-CCrhVdanZHlpnCi4_X-8KQyqP-E1MjHOyd2eM1ylUWzYxKi-80qbNtIhRhfio"/>
+</div>
+<div class="flex flex-col">
+<h2 class="text-primary text-lg font-extrabold leading-tight tracking-widest uppercase neon-glow">Caballero de los Andes</h2>
+<span class="text-[10px] text-primary/60 tracking-[0.3em] uppercase">Respetable Logia Simbólica Nro. 42</span>
+</div>
+</div>
+<div class="flex flex-1 justify-end gap-4">
+<nav class="hidden md:flex items-center gap-8 mr-8">
+<a class="text-primary text-sm font-bold tracking-widest hover:text-white transition-colors" href="#">ORIENTE</a>
+<a class="text-primary/70 text-sm font-bold tracking-widest hover:text-primary transition-colors" href="#">TRABAJOS</a>
+<a class="text-primary/70 text-sm font-bold tracking-widest hover:text-primary transition-colors" href="#">COLUMNAS</a>
+</nav>
+<div class="flex gap-2">
+<button class="flex items-center justify-center rounded-full size-10 bg-primary/10 border border-primary/30 text-primary hover:bg-primary hover:text-black transition-all">
+<span class="material-symbols-outlined text-[20px]">notifications</span>
+</button>
+<button class="flex items-center justify-center rounded-full size-10 bg-primary/10 border border-primary/30 text-primary hover:bg-primary hover:text-black transition-all">
+<span class="material-symbols-outlined text-[20px]">menu</span>
+</button>
+</div>
+</div>
+</header>
+<main class="flex-1">
+<!-- Hero Section: Mystic Futurism -->
+<section class="relative h-[60vh] flex flex-col justify-center items-center px-4 overflow-hidden border-b border-primary/10">
+<div class="absolute inset-0 z-0 opacity-40">
+<div class="absolute inset-0 bg-[radial-gradient(circle_at_center,_var(--tw-gradient-stops))] from-primary/20 via-transparent to-transparent"></div>
+<img class="w-full h-full object-cover mix-blend-overlay" data-alt="Fondo místico de nebulosa dorada y geometría sagrada" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDiBnOiORJHDNDIy0cQKVwcoZ_2bchCBDYggREHBMqkP_EVmUM7guMDtqwon3VKarh98TQ9oSswOBdhjtjx1d8adLaB0dLwoD8m_ON30FtXc4H1s61jTrJUmFEGwVPdtRXi-ljKzboQKZXb4IMtYDxhXVgzmxBkSynx4_6iUoxGecMs1KM1bi1wImjGGCsI1h5ee3GXghrjxTcaGHnfBUNdcEcP7-ki9_g2EG1FtQhacvjEyCH1obuGJT8JgJ1DMs7WoihJH0j2SJ0"/>
+</div>
+<div class="relative z-10 text-center space-y-6 max-w-4xl">
+<div class="inline-block px-4 py-1 border border-primary/50 rounded-full bg-black/60 backdrop-blur-sm">
+<p class="text-primary text-xs font-bold tracking-[0.5em] uppercase">Bajo la Bóveda Celeste</p>
+</div>
+<h1 class="text-5xl md:text-7xl font-extrabold text-white tracking-tighter neon-glow">
+                        CÁMARA DE <span class="text-primary">DIGNATARIOS</span>
+</h1>
+<p class="text-slate-400 text-lg md:text-xl font-light leading-relaxed max-w-2xl mx-auto italic">
+                        "Donde la luz de la sabiduría disipa las tinieblas de la ignorancia, guiados por la rectitud de la escuadra y la amplitud del compás."
+                    </p>
+<div class="pt-8">
+<button class="px-8 py-3 bg-primary text-black font-bold tracking-widest uppercase rounded-sm hover:bg-white transition-all shadow-[0_0_20px_rgba(244,192,37,0.4)]">
+                            Ver Estatutos del Oriente
+                        </button>
+</div>
+</div>
+</section>
+<!-- Tabs Selection -->
+<div class="bg-black/40 backdrop-blur-md border-b border-primary/10 sticky top-[73px] z-40">
+<div class="max-w-[1200px] mx-auto flex justify-center gap-12 px-4">
+<a class="border-b-2 border-primary py-4 text-primary text-sm font-bold tracking-[0.2em] uppercase transition-all" href="#">Dignatarios</a>
+<a class="border-b-2 border-transparent py-4 text-slate-500 hover:text-primary/70 text-sm font-bold tracking-[0.2em] uppercase transition-all" href="#">Oficialidad</a>
+<a class="border-b-2 border-transparent py-4 text-slate-500 hover:text-primary/70 text-sm font-bold tracking-[0.2em] uppercase transition-all" href="#">Past Masters</a>
+</div>
+</div>
+<!-- Dignataries Grid -->
+<section class="max-w-[1200px] mx-auto px-6 py-20">
+<div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+<!-- Venerable Maestro -->
+<div class="group relative flex flex-col items-center p-8 bg-primary/5 border-neon rounded-xl hover:bg-primary/10 transition-all duration-500">
+<div class="absolute -top-4 px-4 py-1 bg-primary text-black text-[10px] font-black tracking-widest uppercase">Trono de Salomón</div>
+<div class="relative size-48 mb-8">
+<div class="absolute inset-0 rounded-full border-2 border-dashed border-primary/30 animate-[spin_20s_linear_infinite]"></div>
+<div class="absolute inset-2 rounded-full overflow-hidden border-2 border-primary">
+<img class="w-full h-full object-cover grayscale group-hover:grayscale-0 transition-all" data-alt="Retrato solemne de un hombre sabio con vestiduras oscuras" src="https://lh3.googleusercontent.com/aida-public/AB6AXuC5Q_tUwWIAfcn9VISbGdRmD8qvLer-MCy8NxhPTVfZvpGSX3CsUYiOioRLarvcgCdkbUYE7RBLC9h7wzJM_SwhvKrKSJXyIB9yc6hD0A-xKDkzP5osePCA-p2aXOLq8YUSFidUCRc1OVpeYa0FaqaJ2vkuvKUl-KaWI64c2tT9G6bpg2pDmRFOEb1lOHmMdZyR-iUJwDqZeBgjTbf0x4FKevkRFYqHoXSOl20ZR3n5dmn9qI9vPLKW6k9do7WuvPLZGCJ2-4t1Fxg"/>
+</div>
+</div>
+<h3 class="text-2xl font-bold text-white mb-2 text-center uppercase tracking-wide">Venerable Maestro</h3>
+<p class="text-primary font-bold tracking-widest text-sm mb-4">M.·. M.·. ALEJANDRO VILLA</p>
+<p class="text-slate-400 text-sm text-center leading-relaxed">Encargado de dirigir los trabajos en el Templo, portador del mallete de la autoridad y la sabiduría suprema del Oriente.</p>
+<div class="mt-6 flex gap-4 text-primary/40">
+<span class="material-symbols-outlined">star</span>
+<span class="material-symbols-outlined">architecture</span>
+<span class="material-symbols-outlined">star</span>
+</div>
+</div>
+<!-- Primer Vigilante -->
+<div class="group relative flex flex-col items-center p-8 bg-primary/5 border-neon rounded-xl hover:bg-primary/10 transition-all duration-500">
+<div class="absolute -top-4 px-4 py-1 bg-primary text-black text-[10px] font-black tracking-widest uppercase">Columna J</div>
+<div class="relative size-48 mb-8">
+<div class="absolute inset-0 rounded-full border-2 border-dashed border-primary/30 animate-[spin_25s_linear_infinite_reverse]"></div>
+<div class="absolute inset-2 rounded-full overflow-hidden border-2 border-primary/60">
+<img class="w-full h-full object-cover grayscale group-hover:grayscale-0 transition-all" data-alt="Retrato de hombre firme con mirada decidida" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDv_QQPli-EqVKtDI72laaba6Q8xPwslTBwrI3WtyvfUrjiz8n-J9G8l395jYJu65VgKD5EjviAMelYVJ21i_CKKpnbrMR1TTXl3ucW5QwiH9_dlrrvJgfQxS9KVI54d8qDGIGau34qSHll5bd9qA3Mi5ctPYYladezdxN0mQIBCNv2KoLkwP6ZRtWRSnbPtQlESjsNHi4fClXgC4-RcMiH5gNRtuWCoTHwcUTPIQ2WskrbOSJRnD7QClZY6a8zY9zJtf2tIl19mkE"/>
+</div>
+</div>
+<h3 class="text-2xl font-bold text-white mb-2 text-center uppercase tracking-wide">Primer Vigilante</h3>
+<p class="text-primary font-bold tracking-widest text-sm mb-4">M.·. M.·. RICARDO MONTES</p>
+<p class="text-slate-400 text-sm text-center leading-relaxed">Custodio de la fuerza y el vigor de la Logia, encargado de la instrucción de los Compañeros y el orden en el Occidente.</p>
+<div class="mt-6 flex gap-4 text-primary/40">
+<span class="material-symbols-outlined">shield</span>
+</div>
+</div>
+<!-- Segundo Vigilante -->
+<div class="group relative flex flex-col items-center p-8 bg-primary/5 border-neon rounded-xl hover:bg-primary/10 transition-all duration-500">
+<div class="absolute -top-4 px-4 py-1 bg-primary text-black text-[10px] font-black tracking-widest uppercase">Columna B</div>
+<div class="relative size-48 mb-8">
+<div class="absolute inset-0 rounded-full border-2 border-dashed border-primary/30 animate-[spin_30s_linear_infinite]"></div>
+<div class="absolute inset-2 rounded-full overflow-hidden border-2 border-primary/60">
+<img class="w-full h-full object-cover grayscale group-hover:grayscale-0 transition-all" data-alt="Retrato de hombre joven y reflexivo" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDEH3vpL02Wh7xvLqdTXWJP5zhL2boVIejc9ANAMnY5ylNMzElmw_2xhsnEdyqL_fdxITnhL4AUN4RCNyJHScJ30pmD9ro1OjRx4vxRKvjgWaRoZhvQdxQotALxvklKX7WrPNJY0T3HOXrMtlnax0u4qOfCaaWFvmKC2t7LOxdQi2VBq_yeneO0ktFJtsHEWIRhafwzi2r0u7N7RjGkhS7ifcpcgbhX0yayTkm2kkU1yyds9IPZjNtF5WLt4qzHUDG9Ko4W8OQM7RE"/>
+</div>
+</div>
+<h3 class="text-2xl font-bold text-white mb-2 text-center uppercase tracking-wide">Segundo Vigilante</h3>
+<p class="text-primary font-bold tracking-widest text-sm mb-4">M.·. M.·. GABRIEL LUNA</p>
+<p class="text-slate-400 text-sm text-center leading-relaxed">Guía de los Aprendices en su búsqueda de la Luz, simboliza la belleza que debe adornar toda obra masónica.</p>
+<div class="mt-6 flex gap-4 text-primary/40">
+<span class="material-symbols-outlined">auto_awesome</span>
+</div>
+</div>
+</div>
+</section>
+<!-- Symbolic Footer Info -->
+<section class="bg-black py-16 border-t border-primary/10">
+<div class="max-w-[1200px] mx-auto px-6 grid grid-cols-1 md:grid-cols-2 gap-12 items-center">
+<div>
+<h4 class="text-primary font-extrabold tracking-widest text-xl mb-6 uppercase neon-glow">El Triángulo de Autoridad</h4>
+<p class="text-slate-400 leading-relaxed mb-6">
+                            En la Logia Caballero de los Andes, las Luces representan no solo el mando, sino la responsabilidad sagrada de conducir a los hermanos hacia la perfección moral. A través de la mística futurista, honramos las tradiciones milenarias proyectándolas hacia el infinito.
+                        </p>
+<div class="flex items-center gap-4">
+<div class="size-12 rounded bg-primary/20 flex items-center justify-center text-primary border border-primary/40">
+<span class="material-symbols-outlined">menu_book</span>
+</div>
+<div>
+<p class="text-white font-bold">Constitución Interna</p>
+<p class="text-slate-500 text-xs tracking-tighter uppercase">Documento Reservado del Oriente</p>
+</div>
+</div>
+</div>
+<div class="bg-primary/5 p-8 rounded-xl border border-primary/20 relative overflow-hidden">
+<div class="absolute top-0 right-0 p-4 opacity-10">
+<span class="material-symbols-outlined text-[120px] text-primary">change_history</span>
+</div>
+<blockquote class="relative z-10 italic text-slate-300 text-lg">
+                            "La piedra bruta se pule con el esfuerzo del espíritu y la dirección de la Luz. Cada dignatario es un pilar que sostiene el templo de la humanidad futura."
+                        </blockquote>
+<p class="mt-4 text-primary text-sm font-bold tracking-widest">— GRAN LOGIA DE LOS ANDES</p>
+</div>
+</div>
+</section>
+</main>
+<footer class="bg-black py-10 px-6 border-t border-primary/10 text-center">
+<div class="flex flex-col items-center gap-4">
+<div class="size-8 opacity-50">
+<img alt="Logo pie de página" class="w-full h-full object-contain grayscale" data-alt="Emblema masónico minimalista en gris" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCYtXTaGOmnkNp7W3NcVTgVgDM9CKhPFy4BtrtMr4GeHDvh6lUkMUX0hFNKDZoJKnQht6BwFn46sSUe9u46Gw67zf4wR2uojlRCX4-XDlbjNNDCKwD_9vMBXFtbh3Vt6tsVyoMnJdJuXtQ_0gEaPd0uuei0NO94yqIS3HvUG7HR13WHRFG9bZVDcIGZmVr2L8RyxIJnrEVhM-EZMWQ1Zx2VLFIjRoaeC_Rxvj5yXN8P19yi1t7OKKu5OTLqfPyA0kiyQYWtWIsVXs8"/>
+</div>
+<p class="text-slate-600 text-[10px] tracking-[0.4em] uppercase">S.·. F.·. U.·. — Al Gran Arquitecto del Universo</p>
+<p class="text-slate-800 text-[9px] mt-2 italic">Caballero de los Andes Nro. 42 | Todos los derechos reservados bajo la Bóveda Celeste</p>
+</div>
+</footer>
+</div>
+</div>
+</body></html>

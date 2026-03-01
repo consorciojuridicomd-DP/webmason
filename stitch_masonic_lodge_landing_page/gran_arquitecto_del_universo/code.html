@@ -1,0 +1,169 @@
+<!DOCTYPE html>
+
+<html class="dark" lang="es"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    colors: {
+                        "primary": "#f4c025",
+                        "background-light": "#f8f8f5",
+                        "background-dark": "#000000",
+                    },
+                    fontFamily: {
+                        "display": ["Manrope", "sans-serif"]
+                    },
+                    borderRadius: {"DEFAULT": "0.125rem", "lg": "0.25rem", "xl": "0.5rem", "full": "0.75rem"},
+                },
+            },
+        }
+    </script>
+<style>
+        .gold-glow {
+            box-shadow: 0 0 20px rgba(244, 192, 37, 0.3);
+        }
+        .text-glow {
+            text-shadow: 0 0 10px rgba(244, 192, 37, 0.5);
+        }
+        .border-gold {
+            border-color: rgba(244, 192, 37, 0.4);
+        }
+        .bg-mystic-gradient {
+            background: radial-gradient(circle at center, rgba(244, 192, 37, 0.1) 0%, rgba(0, 0, 0, 1) 70%);
+        }
+    </style>
+</head>
+<body class="bg-background-dark font-display text-slate-100 antialiased overflow-x-hidden">
+<div class="relative flex min-h-screen w-full flex-col">
+<!-- Top Navigation -->
+<header class="flex items-center justify-between border-b border-primary/20 px-6 py-4 lg:px-20 bg-background-dark/80 backdrop-blur-md sticky top-0 z-50">
+<div class="flex items-center gap-4">
+<div class="size-8 text-primary">
+<span class="material-symbols-outlined text-4xl">architecture</span>
+</div>
+<h2 class="text-primary text-xl font-bold tracking-widest uppercase">Logia Masónica</h2>
+</div>
+<nav class="hidden md:flex items-center gap-10">
+<a class="text-slate-300 hover:text-primary text-sm font-medium transition-colors tracking-widest uppercase" href="#">G.A.D.U.</a>
+<a class="text-slate-300 hover:text-primary text-sm font-medium transition-colors tracking-widest uppercase" href="#">Geometría</a>
+<a class="text-slate-300 hover:text-primary text-sm font-medium transition-colors tracking-widest uppercase" href="#">Simbolismo</a>
+<a class="text-slate-300 hover:text-primary text-sm font-medium transition-colors tracking-widest uppercase" href="#">Contacto</a>
+</nav>
+<div class="flex items-center gap-4">
+<button class="flex items-center justify-center rounded bg-primary/10 border border-primary/30 p-2 hover:bg-primary/20 transition-all">
+<span class="material-symbols-outlined text-primary">menu</span>
+</button>
+</div>
+</header>
+<main class="flex-1">
+<!-- Hero Section / G.A.D.U. Centerpiece -->
+<section class="relative flex flex-col items-center justify-center pt-20 pb-16 px-4 bg-mystic-gradient overflow-hidden">
+<div class="absolute inset-0 opacity-20 pointer-events-none" style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuBbAnW9FqNYQQTd_bM8VZiKAiSwstH1Off_xDkIkFRR8xXO69smQWI0A0f9F0HinDrhMkKGGYhC4R0fKD41iJ747W-ZWHYoJYsEOFYCSMIwp6sOGbUmp_rFMnNIZf9ymg6NqK06UX5QdtJBYzuZWwuYHWHs6VM_wgV17MAUEtp9L_Dq_MuEjAmgONXGwvP8edFpDGcxilQa0qbil4_z9LXVPjY164rcj4tZo4RkbKFOS43Nlq7okAImo-xBNxq4_h7VwlBaE1X_lFw');"></div>
+<!-- Glowing Centerpiece -->
+<div class="relative mb-12">
+<div class="absolute inset-0 blur-3xl bg-primary/20 rounded-full animate-pulse"></div>
+<img alt="Emblema Masónico de la Escuadra y el Compás" class="relative w-48 h-48 md:w-64 md:h-64 object-contain drop-shadow-[0_0_15px_rgba(244,192,37,0.8)]" data-alt="Emblema Masónico de la Escuadra y el Compás dorado resplandeciente" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBJuG3hk50vBh-99hGxKOvjm6FE-b6ATBSjLqPEBKsQhT_ca_evtwzPeXoMmNRKliTqalgjWErOL4ArIUIZOWHk4dUO4cGLoasfxl20wEvX0dRYCGeuQXwXc2bpra2YX5T2YD1Bz-USKoPHZZJwS9MJJDcimH_6qlBVqjaKugxqmij0Yb_ksVCd4JExfdPxtLX890Jw81Uobjif2iRzgZ481wq738IXrC7gUlsoFC7P0QV2N6hTOSf_2pSJGV6M4ZvbhdkrfvNwTT0"/>
+</div>
+<div class="max-w-3xl text-center space-y-6 relative z-10">
+<h1 class="text-primary tracking-[0.2em] text-4xl md:text-6xl font-bold uppercase text-glow">
+                        A.L.G.D.G.A.D.U.
+                    </h1>
+<p class="text-slate-300 text-lg md:text-xl font-light leading-relaxed max-w-2xl mx-auto italic border-y border-primary/20 py-6">
+                        "El principio creador que rige el orden del cosmos y la geometría sagrada de la existencia."
+                    </p>
+</div>
+</section>
+<!-- Mystical Concepts Grid -->
+<section class="px-6 py-20 lg:px-40 max-w-7xl mx-auto">
+<div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+<!-- El Ojo que todo lo ve -->
+<div class="group relative overflow-hidden rounded-xl border border-primary/20 bg-primary/5 p-8 flex flex-col items-center text-center transition-all hover:bg-primary/10 hover:border-primary/50">
+<div class="mb-6 rounded-full bg-primary/10 p-4 border border-primary/30 group-hover:scale-110 transition-transform">
+<span class="material-symbols-outlined text-primary text-5xl">visibility</span>
+</div>
+<h3 class="text-primary text-xl font-bold mb-4 tracking-wider uppercase">El Ojo que todo lo ve</h3>
+<p class="text-slate-400 text-sm leading-relaxed">
+                            Representación de la vigilancia divina y la conciencia suprema que trasciende los límites del tiempo y el espacio.
+                        </p>
+<div class="absolute bottom-0 left-0 w-full h-1 bg-primary scale-x-0 group-hover:scale-x-100 transition-transform origin-left"></div>
+</div>
+<!-- Geometría Sagrada -->
+<div class="group relative overflow-hidden rounded-xl border border-primary/20 bg-primary/5 p-8 flex flex-col items-center text-center transition-all hover:bg-primary/10 hover:border-primary/50">
+<div class="mb-6 rounded-full bg-primary/10 p-4 border border-primary/30 group-hover:scale-110 transition-transform">
+<span class="material-symbols-outlined text-primary text-5xl">pentagon</span>
+</div>
+<h3 class="text-primary text-xl font-bold mb-4 tracking-wider uppercase">Geometría Sagrada</h3>
+<p class="text-slate-400 text-sm leading-relaxed">
+                            Los patrones numéricos y las proporciones divinas que estructuran la realidad, desde el átomo hasta las galaxias.
+                        </p>
+<div class="absolute bottom-0 left-0 w-full h-1 bg-primary scale-x-0 group-hover:scale-x-100 transition-transform origin-left"></div>
+</div>
+<!-- Orden del Caos -->
+<div class="group relative overflow-hidden rounded-xl border border-primary/20 bg-primary/5 p-8 flex flex-col items-center text-center transition-all hover:bg-primary/10 hover:border-primary/50">
+<div class="mb-6 rounded-full bg-primary/10 p-4 border border-primary/30 group-hover:scale-110 transition-transform">
+<span class="material-symbols-outlined text-primary text-5xl">hub</span>
+</div>
+<h3 class="text-primary text-xl font-bold mb-4 tracking-wider uppercase">Orden del Caos</h3>
+<p class="text-slate-400 text-sm leading-relaxed">
+                            La armonía que emerge de la entropía. "Ordo ab Chao", la búsqueda constante del equilibrio en el universo.
+                        </p>
+<div class="absolute bottom-0 left-0 w-full h-1 bg-primary scale-x-0 group-hover:scale-x-100 transition-transform origin-left"></div>
+</div>
+</div>
+</section>
+<!-- Featured Image Gallery Section -->
+<section class="px-6 py-20 bg-gradient-to-b from-transparent to-primary/5">
+<div class="max-w-6xl mx-auto">
+<h2 class="text-primary text-2xl font-bold mb-12 text-center tracking-[0.3em] uppercase">Manifestaciones del Arquitecto</h2>
+<div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
+<div class="aspect-[4/5] relative overflow-hidden rounded-lg group border border-primary/20">
+<img alt="Nebulosa espacial" class="absolute inset-0 w-full h-full object-cover transition-transform duration-700 group-hover:scale-110" data-alt="Nebulosa cósmica vibrante representando el caos creativo" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDguhuVRBVWDcIiWmLz-CiwdQbdep59kNMyZ_e7K8iZFMd3pMAzIaoEeTNIDY_E2Emel8iXdPawZteS2Br_s-Cw_u3VFh-u3j1kuGEXK5sJqVEqxMr3YBh6en6ZYMkp3FPblzvvgHONLYMzZ3N3C0JSpywJiVZ5koiFczq3N-fTkVJLwTkG39b-vBQnk88x6wfL0yE-x53tCuJ4RBKaYM-BuCDS7whcTeA2iOmFJ9yRQxuQQH-GFFzRHJmGGnmkWT4oNFr5YRPyXgg"/>
+<div class="absolute inset-0 bg-gradient-to-t from-background-dark via-transparent to-transparent opacity-80"></div>
+<div class="absolute bottom-6 left-6">
+<p class="text-primary font-bold tracking-widest text-sm uppercase">El Taller Cósmico</p>
+</div>
+</div>
+<div class="aspect-[4/5] relative overflow-hidden rounded-lg group border border-primary/20">
+<img alt="Detalle arquitectura gótica" class="absolute inset-0 w-full h-full object-cover transition-transform duration-700 group-hover:scale-110" data-alt="Arquitectura de piedra intrincada con patrones geométricos" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDfbC2KgJIsYmQwNR2TApo0-SeP8SxolQhTPg-9qEG6vNQceR_GGu_6Jc04Bf02F5FlCalbqpJ9ZpBhScVullh3KEpyXLVFFi-GfhEnBiGuBrichatY3xNq-W9l9fovyIcNolts0e_LnkEclY0Edo1jwlVEm-knAcBFlL_V4OUvCawtUR65UvVXrJD9YQ18eheylUPyxsS9Lq5HL3w44fEyf9tf-a7XdpLIHs15CMtckxxti4-jI4w5qijHUMiohCv0ZeBfS6wHNlk"/>
+<div class="absolute inset-0 bg-gradient-to-t from-background-dark via-transparent to-transparent opacity-80"></div>
+<div class="absolute bottom-6 left-6">
+<p class="text-primary font-bold tracking-widest text-sm uppercase">Piedra y Medida</p>
+</div>
+</div>
+<div class="aspect-[4/5] relative overflow-hidden rounded-lg group border border-primary/20">
+<img alt="Cielo estrellado" class="absolute inset-0 w-full h-full object-cover transition-transform duration-700 group-hover:scale-110" data-alt="Cielo estrellado profundo representando el infinito" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCnRgHPoX1LTKVxbfibC--pK820kkQd3fyNqJKiy-8eehnk49mQDsAyjMe-K6EmDDJrr47TbMT5vvDH1Wm1zlHkjI0u-fUfPUJL7RfBr939rleLUWKMDInLaYC6cVgTzxz1QL2d4Tzq__r9XrY8sfKXJerVNnI9yuDc1PiQvkJr_2d8_og1is9gFTgfyC5n-mNWR3uRjFM9Tpy1qQDgbZXzQMN5q3u4XVpmPsZfs3qUkHEgiIUIYGFKibvKMZn6natbVHRKrk5XnAs"/>
+<div class="absolute inset-0 bg-gradient-to-t from-background-dark via-transparent to-transparent opacity-80"></div>
+<div class="absolute bottom-6 left-6">
+<p class="text-primary font-bold tracking-widest text-sm uppercase">El Plan Maestro</p>
+</div>
+</div>
+</div>
+</div>
+</section>
+</main>
+<!-- Footer -->
+<footer class="bg-background-dark border-t border-primary/20 px-6 py-12 lg:px-20">
+<div class="max-w-7xl mx-auto flex flex-col md:flex-row justify-between items-center gap-8">
+<div class="flex items-center gap-3">
+<span class="material-symbols-outlined text-primary text-3xl">token</span>
+<span class="text-primary font-bold tracking-[0.2em] uppercase">Logia Masónica del Universo</span>
+</div>
+<div class="flex gap-6 text-slate-500 text-sm uppercase tracking-widest font-medium">
+<a class="hover:text-primary transition-colors" href="#">Términos</a>
+<a class="hover:text-primary transition-colors" href="#">Privacidad</a>
+<a class="hover:text-primary transition-colors" href="#">A.L.G.D.G.A.D.U.</a>
+</div>
+<div class="text-slate-500 text-xs text-center md:text-right">
+                    © 2024 Logia Masónica. Todos los derechos reservados.<br/>
+                    Que la luz ilumine vuestro camino.
+                </div>
+</div>
+</footer>
+</div>
+</body></html>

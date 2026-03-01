@@ -1,0 +1,167 @@
+<!DOCTYPE html>
+
+<html class="dark" lang="es"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@300;400;500;700;800&amp;family=Playfair+Display:ital,wght@0,400;0,700;1,400&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    colors: {
+                        "primary": "#f4c025",
+                        "background-light": "#f8f8f5",
+                        "background-dark": "#000000",
+                    },
+                    fontFamily: {
+                        "display": ["Manrope", "sans-serif"],
+                        "serif": ["Playfair Display", "serif"]
+                    },
+                    borderRadius: { "DEFAULT": "0.125rem", "lg": "0.25rem", "xl": "0.5rem", "full": "0.75rem" },
+                },
+            },
+        }
+    </script>
+<style>
+        .glass-effect {
+            background: rgba(244, 192, 37, 0.05);
+            backdrop-filter: blur(12px);
+            border: 1px solid rgba(244, 192, 37, 0.2);
+        }
+        .neon-glow {
+            box-shadow: 0 0 15px rgba(244, 192, 37, 0.3);
+        }
+        .text-neon {
+            text-shadow: 0 0 10px rgba(244, 192, 37, 0.5);
+        }
+    </style>
+</head>
+<body class="bg-background-dark text-slate-100 font-display selection:bg-primary/30">
+<div class="relative min-h-screen flex flex-col overflow-x-hidden">
+<!-- Background Watermark -->
+<div class="fixed inset-0 z-0 opacity-5 flex items-center justify-center pointer-events-none">
+<img alt="Logo Masónico" class="w-[800px] h-[800px] object-contain" data-alt="Escudo masónico estilizado como marca de agua" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBg5yrO-crCDKlioeaBjRQ4z03umIS0UjsuTzwc0Y4epCoaTKMGKmwrWy_OJRlTPLo1ZY4KGVoUmmx11oelvCI-elEU8GflxQWnWsjPMdXjfXa7x-xfA6WQkB5p3IfmhS5l4kzNRxk_8_0dxVyln0rlXHaAxkM2NBvor7vf7wNECJJXHXjYeb7x6ivh980sSMRCVEel00CGm7VhxZby2QdoBno7T5zZL26om3xce7Xjqjk-vFF4dAjsjtiIcOiFAs6QIU0sRa9JQyM"/>
+</div>
+<div class="layout-container flex h-full grow flex-col z-10">
+<!-- Top Navigation Bar -->
+<header class="flex items-center justify-between border-b border-primary/20 px-6 md:px-20 py-4 bg-black/80 backdrop-blur-md sticky top-0 z-50">
+<div class="flex items-center gap-4 text-primary">
+<img alt="Logo" class="size-10 object-contain" data-alt="Pequeño logo masónico dorado en el encabezado" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAmRdIXl8raDYCW6Ogl8RGdLMrTzvioT_hu29EnBdL-IohaneF1PRiXSpXB36ducG_LGTgwMwL0ofgnmto_P-3XVgR7IQOp3X4ER8_qn0ImvYmyswG7CvX5ZOaj7JNlUbvWCA81r_WGYm_jH-1iJ8uWa3AnqD5x6okHfMb3ouR88_3DT7QCacqOrwO-nM3Svpm3uOOdKPTS9a3HtlV9qjRAkdhfkHnz1CoYIIwjIl_G-1NbZmbbTtcuOG_dWm7BntxYOqW37vk0-u8"/>
+<h2 class="text-primary text-xl font-bold font-serif tracking-widest uppercase">Masonería Digital</h2>
+</div>
+<div class="hidden md:flex flex-1 justify-end gap-10">
+<nav class="flex items-center gap-8">
+<a class="text-slate-300 hover:text-primary transition-colors text-sm font-medium uppercase tracking-widest" href="#">El Ara</a>
+<a class="text-slate-300 hover:text-primary transition-colors text-sm font-medium uppercase tracking-widest" href="#">Simbolismo</a>
+<a class="text-slate-300 hover:text-primary transition-colors text-sm font-medium uppercase tracking-widest" href="#">Contacto</a>
+</nav>
+<button class="flex items-center justify-center rounded-full px-4 py-2 border border-primary/40 hover:bg-primary/10 transition-all">
+<span class="material-symbols-outlined text-primary">menu</span>
+</button>
+</div>
+</header>
+<main class="flex-1 flex flex-col items-center">
+<!-- Hero Section -->
+<section class="w-full max-w-6xl px-6 py-16 md:py-24 text-center">
+<div class="inline-block px-4 py-1 mb-6 border border-primary/30 rounded-full bg-primary/5">
+<span class="text-primary text-xs font-bold uppercase tracking-[0.3em]">Cámara del Templo</span>
+</div>
+<h1 class="text-slate-100 font-serif text-5xl md:text-7xl font-bold leading-tight mb-6">
+                        El Ara Sagrada y las <br/>
+<span class="text-primary italic text-neon">Tres Grandes Luces</span>
+</h1>
+<p class="text-primary/80 font-serif text-xl md:text-2xl italic max-w-2xl mx-auto mb-8">
+                        "El corazón del Templo donde reside la Verdad"
+                    </p>
+<div class="w-32 h-px bg-gradient-to-r from-transparent via-primary to-transparent mx-auto mb-12"></div>
+</section>
+<!-- Description & Main Content -->
+<section class="w-full max-w-5xl px-6 pb-20">
+<div class="glass-effect rounded-xl p-8 md:p-12 mb-16 relative overflow-hidden">
+<div class="absolute top-0 right-0 p-4 opacity-10">
+<span class="material-symbols-outlined text-9xl text-primary">temple_hindu</span>
+</div>
+<p class="text-slate-300 text-lg md:text-xl leading-relaxed font-light first-letter:text-5xl first-letter:font-serif first-letter:text-primary first-letter:mr-3 first-letter:float-left">
+                            El Ara es el centro de gravedad espiritual de la Logia. Es el altar sagrado donde el tiempo profano se detiene para dar paso a lo eterno. Sobre ella descansan las Tres Grandes Luces, elementos indispensables que guían al iniciado en su búsqueda incesante de la Verdad y la Perfección Moral. Es aquí donde se sellan los juramentos y se manifiesta la presencia de lo Divino a través del simbolismo geométrico y espiritual.
+                        </p>
+</div>
+<!-- The Three Great Lights Cards -->
+<div class="grid grid-cols-1 md:grid-cols-3 gap-8 mb-24">
+<div class="group glass-effect rounded-xl p-8 flex flex-col items-center text-center hover:bg-primary/10 transition-all duration-500">
+<div class="size-16 rounded-full bg-primary/20 flex items-center justify-center mb-6 group-hover:scale-110 transition-transform">
+<span class="material-symbols-outlined text-primary text-4xl">auto_stories</span>
+</div>
+<h3 class="text-primary font-serif text-xl font-bold mb-4 uppercase tracking-wider">Volumen de la Ley</h3>
+<p class="text-slate-400 text-sm leading-relaxed">
+                                Representa la voluntad espiritual y la ley moral universal. Es el cimiento sobre el cual se construye el edificio espiritual del masón.
+                            </p>
+</div>
+<div class="group glass-effect rounded-xl p-8 flex flex-col items-center text-center hover:bg-primary/10 transition-all duration-500 border-primary/40 neon-glow">
+<div class="size-16 rounded-full bg-primary/20 flex items-center justify-center mb-6 group-hover:scale-110 transition-transform">
+<span class="material-symbols-outlined text-primary text-4xl">square_foot</span>
+</div>
+<h3 class="text-primary font-serif text-xl font-bold mb-4 uppercase tracking-wider">La Escuadra</h3>
+<p class="text-slate-400 text-sm leading-relaxed">
+                                Símbolo de la rectitud y la equidad. Nos enseña a regular nuestras acciones de acuerdo con el principio de justicia y deber.
+                            </p>
+</div>
+<div class="group glass-effect rounded-xl p-8 flex flex-col items-center text-center hover:bg-primary/10 transition-all duration-500">
+<div class="size-16 rounded-full bg-primary/20 flex items-center justify-center mb-6 group-hover:scale-110 transition-transform">
+<span class="material-symbols-outlined text-primary text-4xl">architecture</span>
+</div>
+<h3 class="text-primary font-serif text-xl font-bold mb-4 uppercase tracking-wider">El Compás</h3>
+<p class="text-slate-400 text-sm leading-relaxed">
+                                Representa la justicia y el límite necesario de nuestros deseos, manteniendo al hombre en equilibrio con sus semejantes.
+                            </p>
+</div>
+</div>
+<!-- Secondary Section: Las Tres Luces Menores -->
+<div class="w-full">
+<div class="flex items-center gap-4 mb-10">
+<div class="h-px bg-primary/30 flex-1"></div>
+<h2 class="text-primary font-serif text-3xl font-bold italic">Las Tres Luces Menores</h2>
+<div class="h-px bg-primary/30 flex-1"></div>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+<div class="flex items-start gap-4 p-6 border-l border-primary/20 bg-primary/5">
+<span class="material-symbols-outlined text-primary mt-1">light_mode</span>
+<div>
+<h4 class="text-slate-100 font-bold mb-1">El Sol</h4>
+<p class="text-slate-400 text-sm">Gobernando el día, representa la luz de la razón y el conocimiento activo.</p>
+</div>
+</div>
+<div class="flex items-start gap-4 p-6 border-l border-primary/20 bg-primary/5">
+<span class="material-symbols-outlined text-primary mt-1">dark_mode</span>
+<div>
+<h4 class="text-slate-100 font-bold mb-1">La Luna</h4>
+<p class="text-slate-400 text-sm">Gobernando la noche, simboliza la intuición y la reflexión interna.</p>
+</div>
+</div>
+<div class="flex items-start gap-4 p-6 border-l border-primary/20 bg-primary/5">
+<span class="material-symbols-outlined text-primary mt-1">person_search</span>
+<div>
+<h4 class="text-slate-100 font-bold mb-1">Venerable Maestro</h4>
+<p class="text-slate-400 text-sm">Gobernando la Logia, es el pilar de la sabiduría y la dirección espiritual.</p>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- Footer Section -->
+<footer class="w-full mt-auto border-t border-primary/10 py-12 px-6 flex flex-col items-center">
+<img alt="Logo" class="size-16 opacity-50 mb-6 grayscale hover:grayscale-0 transition-all duration-700" data-alt="Logo masónico en el pie de página" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCWZ3WvRoAgm6atFOuzVyOST7aF19Qi5dNoOxN0jBFH6P67T8t8DScOTXVeunoEgZVSW_dTY65ytvAQPgf4xgRUUZj2zJBm0qBzUPzMTuCsbjB293mZQ9vfGfjdKvl5VdISa_K_YuIqcyPp_us0xNppH2tEmj91-tfAUZuOHi3KFH7dmm8lKAcbI42l7LMh0AWBJlQ4jBiTg1gqHa1JvMImP1wQYWPJrvbhxTjaiJRcuNDa4sYcsnZcLZQA1Kt_7xIQsHZLY9RRIoU"/>
+<p class="text-primary/40 text-xs tracking-widest uppercase mb-4">Ad Universi Terrarum Orbis Summi Architecti Gloriam</p>
+<div class="flex gap-6">
+<a class="text-slate-500 hover:text-primary transition-colors" href="#"><span class="material-symbols-outlined">public</span></a>
+<a class="text-slate-500 hover:text-primary transition-colors" href="#"><span class="material-symbols-outlined">mail</span></a>
+<a class="text-slate-500 hover:text-primary transition-colors" href="#"><span class="material-symbols-outlined">share</span></a>
+</div>
+</footer>
+</main>
+</div>
+</div>
+</body></html>

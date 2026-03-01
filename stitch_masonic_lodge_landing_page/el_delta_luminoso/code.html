@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+
+<html class="dark" lang="es"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Caballero de los Andes - Delta Luminoso</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@300;400;600;700;800&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    colors: {
+                        "primary": "#f4c025",
+                        "background-light": "#f8f8f5",
+                        "background-dark": "#000000",
+                    },
+                    fontFamily: {
+                        "display": ["Manrope"]
+                    },
+                    borderRadius: {"DEFAULT": "0.125rem", "lg": "0.25rem", "xl": "0.5rem", "full": "0.75rem"},
+                },
+            },
+        }
+    </script>
+<style>
+        .glow-gold {
+            text-shadow: 0 0 10px rgba(244, 192, 37, 0.5);
+        }
+        .border-glow {
+            box-shadow: 0 0 15px rgba(244, 192, 37, 0.2);
+        }
+        .bg-mystic-gradient {
+            background: radial-gradient(circle at center, rgba(244, 192, 37, 0.15) 0%, rgba(0, 0, 0, 1) 70%);
+        }
+    </style>
+</head>
+<body class="bg-background-light dark:bg-background-dark font-display text-slate-900 dark:text-slate-100 min-h-screen">
+<div class="relative flex h-auto min-h-screen w-full flex-col overflow-x-hidden">
+<div class="layout-container flex h-full grow flex-col">
+<!-- Navigation Header -->
+<header class="flex items-center justify-between border-b border-primary/20 px-6 py-4 lg:px-20 bg-background-dark/80 backdrop-blur-md sticky top-0 z-50">
+<div class="flex items-center gap-4 text-primary">
+<div class="size-8">
+<img alt="Logo Caballero de los Andes" class="w-full h-full object-contain" data-alt="Escudo oficial de la Logia Masónica Caballero de los Andes" src="https://lh3.googleusercontent.com/aida-public/AB6AXuB1O_bbl-hcjQCpe_BL-jWFdbaAIjyZXIh_miJPhXx6_NKeHRTjZGkZLY1dR2726hKX9aBlTTxkZ_Jokj3VcTDAMYBXMH6HHTP5C6gGQ3NWpMvDUMu5FFHkrALMiA3OcavD0MUtPKSUYW75BSUDOMLznJZdanVBk4F7wzzhcw79kk2I1bWY3Mnekw11OolmX-ha6w0N5zvfQojB478pmobuh22y2gmU_d8N91AWtm-AvaGdSuMFSXZHQjYvqhAW-gsytXQx5HmDZUQ"/>
+</div>
+<h2 class="text-primary text-lg font-bold leading-tight tracking-widest uppercase glow-gold">Caballero de los Andes</h2>
+</div>
+<div class="flex flex-1 justify-end gap-6 items-center">
+<nav class="hidden md:flex gap-8 text-xs font-bold tracking-[0.2em] uppercase">
+<a class="hover:text-primary transition-colors" href="../../index.php">El Taller</a>
+<a class="text-primary" href="../../simbolismo.php">Simbolismo</a>
+<a class="hover:text-primary transition-colors" href="../../templo.php">Templo</a>
+</nav>
+<button class="flex items-center justify-center rounded-full h-10 w-10 bg-primary/10 text-primary border border-primary/30 hover:bg-primary/20 transition-all" onclick="toggleMobileMenu()">
+<span class="material-symbols-outlined">menu</span>
+</button>
+</div>
+</header>
+<main class="flex-1 flex flex-col items-center">
+<!-- Hero Section: El Delta Luminoso -->
+<section class="w-full max-w-[1200px] px-6 py-12 md:py-20 flex flex-col items-center text-center">
+<div class="relative w-full max-w-2xl aspect-square mb-12 flex items-center justify-center bg-mystic-gradient rounded-full">
+<div class="absolute inset-0 flex items-center justify-center">
+<!-- Sacred Geometry Overlay -->
+<div class="w-full h-full opacity-20 animate-pulse border-[1px] border-primary rounded-full scale-90"></div>
+<div class="absolute w-3/4 h-3/4 border-[1px] border-primary/40 rotate-45"></div>
+</div>
+<div class="relative z-10 w-full h-full flex items-center justify-center">
+<div class="w-80 h-80 bg-cover bg-center drop-shadow-[0_0_30px_rgba(244,192,37,0.6)]" data-alt="Triángulo dorado resplandeciente con un ojo central rodeado de geometría sagrada" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuA9vVNTtv0cY2gujg7eVJ7TRPuypApuMc9iqOPzagUbK9Ho8OxwqVFEvR3_j_h9N12slfjwaUnNne5xYBuMQIf3IbPcS7y1h8W_HO59faoIqV0rB7RTlj9WPluYKOHNO9BvuTPhHFwrWrsyOrAxyd93614GvobTzpwZNU9-gW7u9iewJBH-pjZ65VA5ohSGoPsrqzMR70BVeM0fFBphZi7AbY8rd17BApK7vRe14lu9hy17shnP-6xRdprIn5jjf4k_A6FAcFQsnv0"); clip-path: polygon(50% 0%, 0% 100%, 100% 100%);'>
+</div>
+</div>
+</div>
+<div class="max-w-3xl space-y-6">
+<h1 class="text-primary tracking-[0.3em] text-4xl md:text-6xl font-extrabold uppercase glow-gold">Delta Luminoso</h1>
+<div class="h-1 w-24 bg-primary mx-auto"></div>
+<h3 class="text-primary/80 text-xl md:text-2xl font-light italic tracking-wide">La Inteligencia Suprema</h3>
+<p class="text-slate-300 text-lg leading-relaxed font-light">
+                            En el Oriente de nuestro Taller resplandece el Delta Sagrado, emblema eterno del <span class="text-primary font-bold">G.A.D.U.</span>. Es la luz de la verdad que disipa las tinieblas de la ignorancia, guiando a cada Caballero de los Andes hacia la perfección de su Piedra Bruta.
+                        </p>
+</div>
+</section>
+<!-- Symbolism Cards -->
+<section class="w-full bg-primary/5 py-16 border-y border-primary/10">
+<div class="max-w-6xl mx-auto px-6 grid grid-cols-1 md:grid-cols-3 gap-8">
+<div class="p-8 border border-primary/20 bg-background-dark rounded-xl flex flex-col items-center text-center hover:border-primary/50 transition-all group">
+<span class="material-symbols-outlined text-primary text-5xl mb-4 group-hover:scale-110 transition-transform">change_history</span>
+<h4 class="text-primary text-xl font-bold mb-3 uppercase tracking-wider">El Triángulo</h4>
+<p class="text-slate-400 text-sm leading-relaxed">
+                                Representa la Triple Unidad: Sabiduría, Fuerza y Belleza. El equilibrio perfecto que sostiene el universo y la logia bajo la mirada del Gran Arquitecto.
+                            </p>
+</div>
+<div class="p-8 border border-primary/20 bg-background-dark rounded-xl flex flex-col items-center text-center hover:border-primary/50 transition-all group">
+<span class="material-symbols-outlined text-primary text-5xl mb-4 group-hover:scale-110 transition-transform">visibility</span>
+<h4 class="text-primary text-xl font-bold mb-3 uppercase tracking-wider">El Ojo Central</h4>
+<p class="text-slate-400 text-sm leading-relaxed">
+                                Símbolo de la Omnisciencia. Es la consciencia despierta que todo lo observa, recordándonos que nuestros actos están siempre bajo el rigor de la rectitud.
+                            </p>
+</div>
+<div class="p-8 border border-primary/20 bg-background-dark rounded-xl flex flex-col items-center text-center hover:border-primary/50 transition-all group">
+<span class="material-symbols-outlined text-primary text-5xl mb-4 group-hover:scale-110 transition-transform">light_mode</span>
+<h4 class="text-primary text-xl font-bold mb-3 uppercase tracking-wider">La Luz Eterna</h4>
+<p class="text-slate-400 text-sm leading-relaxed">
+                                Rayos de gloria que emanan del centro primordial, iluminando los misterios del espíritu y las leyes inmutables de la creación universal.
+                            </p>
+</div>
+</div>
+</section>
+<!-- Philosophical Quote Section -->
+<section class="w-full max-w-4xl px-6 py-20 text-center">
+<span class="material-symbols-outlined text-primary/30 text-6xl mb-6">format_quote</span>
+<blockquote class="text-2xl md:text-3xl font-light italic text-slate-100 leading-snug">
+                        "El Delta es el foco de donde irradia la Inteligencia Suprema hacia todos los puntos del Cosmos, organizando el caos en orden eterno."
+                    </blockquote>
+<p class="mt-6 text-primary font-bold tracking-widest uppercase text-sm">— Liturgia del Gran Arquitecto</p>
+</section>
+<!-- Footer / Final Image -->
+<section class="w-full h-80 relative overflow-hidden">
+<div class="absolute inset-0 bg-cover bg-fixed bg-center opacity-40" data-alt="Interior de un templo masónico solemne con columnas y luz dorada filtrada" style='background-image: linear-gradient(to top, #000, transparent), url("https://lh3.googleusercontent.com/aida-public/AB6AXuDw5ZvzZMXLsJa9cBg2q0Ykbo2e2Tu_UzVbi6RqZ9lXILu0WBjCxuN0va4lB8y3aDbQeJjNO_XljAp5OE4jc4aDr3DRXQH1P4LKGvgzG49SCOtD7BHsGsXRFTUFa3uYQMGSqWQegamCDM1KaXgLMzHgb-2kcqtlDtEbQ-ttLFTmTssf5eVPJ1xOWfSRajGa-QZ_fymmj59jzD6LeWUYYDcku030ojm9NOwtCQL2Re37qqpWEJIRAZU5Qh0jCixzLAU8DhNnqwYsmW4");'>
+</div>
+<div class="absolute inset-0 flex flex-col items-center justify-center">
+<p class="text-primary/60 text-xs tracking-[0.5em] uppercase">S.F.U.</p>
+<p class="text-white/40 text-[10px] mt-4 uppercase">Rito Escocés Antiguo y Aceptado</p>
+</div>
+</section>
+</main>
+<footer class="bg-background-dark border-t border-primary/10 py-8 px-6 text-center">
+<p class="text-slate-500 text-xs tracking-widest">A.·. L.·. G.·. D.·. G.·. A.·. D.·. U.·. — Valparaíso, Cordillera de los Andes</p>
+</footer>
+</div>
+</div>
+</body></html>

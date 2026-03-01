@@ -1,0 +1,339 @@
+<!DOCTYPE html>
+
+<html class="dark" lang="es"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@200;300;400;500;600;700;800&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    colors: {
+                        "primary": "#f4c025",
+                        "background-light": "#f8f8f5",
+                        "background-dark": "#000000",
+                        "surface-dark": "#1a1810",
+                        "border-gold": "#3d3515"
+                    },
+                    fontFamily: {
+                        "display": ["Manrope", "sans-serif"]
+                    },
+                    borderRadius: {"DEFAULT": "0.125rem", "lg": "0.25rem", "xl": "0.5rem", "full": "0.75rem"},
+                },
+            },
+        }
+    </script>
+<style>
+        .glowing-gold {
+            box-shadow: 0 0 15px rgba(244, 192, 37, 0.4);
+        }
+        .mystic-gradient {
+            background: linear-gradient(135deg, #1a1810 0%, #0a0905 100%);
+        }
+    </style>
+</head>
+<body class="bg-background-light font-display text-slate-900 dark:text-slate-100 min-h-screen" style="background-color: #000000;">
+<div class="relative flex min-h-screen w-full flex-col overflow-x-hidden">
+<header class="sticky top-0 z-50 w-full border-b border-border-gold backdrop-blur-md px-6 lg:px-20 py-4 flex items-center justify-between" style="background-color: rgba(0, 0, 0, 0.8);">
+<div class="flex items-center gap-4 text-primary">
+<div class="size-8">
+<svg fill="none" viewbox="0 0 48 48" xmlns="http://www.w3.org/2000/svg">
+<g clip-path="url(#clip0_6_535)">
+<path clip-rule="evenodd" d="M47.2426 24L24 47.2426L0.757355 24L24 0.757355L47.2426 24ZM12.2426 21H35.7574L24 9.24264L12.2426 21Z" fill="currentColor" fill-rule="evenodd"></path>
+</g>
+<defs><clippath id="clip0_6_535"><rect fill="white" height="48" width="48"></rect></clippath></defs>
+</svg>
+</div>
+<h2 class="text-slate-100 text-xl font-extrabold leading-tight tracking-tight">Caballero de los Andes</h2>
+</div>
+<nav class="flex items-center gap-8">
+<a class="hidden md:flex items-center gap-2 text-primary hover:text-primary/80 transition-colors text-sm font-bold uppercase tracking-widest" href="#">
+<span class="material-symbols-outlined text-lg">door_open</span>
+                    Portal Principal
+                </a>
+<div class="flex gap-3">
+<button class="flex size-10 items-center justify-center rounded-lg bg-surface-dark border border-border-gold text-primary hover:bg-primary/10 transition-all">
+<span class="material-symbols-outlined">notifications</span>
+</button>
+<button class="flex size-10 items-center justify-center rounded-lg bg-surface-dark border border-border-gold text-primary hover:bg-primary/10 transition-all">
+<span class="material-symbols-outlined">settings</span>
+</button>
+<div class="size-10 rounded-full border-2 border-primary overflow-hidden">
+<img class="w-full h-full object-cover" data-alt="Portrait of a distinguished man in formal attire" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDH-G-uFR8osNA825fxQCbPerun1UsqjjnCicYZszTvVT7mYLPwIvavRwuyNbq_nRcljp6gPkuKPzaMeBCG8VgsW8EfwUCufVLjFhmNtKPiMY3UyU4QLL1qXFPzEkQ-7Na3qJA6QCAk6zotn-cjV-LLPLfJUlNYXiX69SDGWA-htJjaj4gdbTJsm7fwxIWpxcV0gp0f2ZTWCv4r2DdrvpsxuIy4wSyaRV-BwstosaJTT0Dz1pxyQv-7jPp1PaDKRHvQ7z7YCIaf0ic"/>
+</div>
+</div>
+</nav>
+</header>
+<main class="flex-1 max-w-7xl mx-auto w-full px-6 py-10 grid grid-cols-1 lg:grid-cols-12 gap-8">
+<aside class="lg:col-span-4 flex flex-col gap-6">
+<div class="bg-surface-dark border border-border-gold rounded-xl p-8 flex flex-col items-center text-center mystic-gradient shadow-2xl">
+<div class="relative mb-6">
+<div class="absolute inset-0 rounded-full bg-primary/20 blur-xl"></div>
+<div class="relative size-40 rounded-full border-4 border-primary p-1 glowing-gold overflow-hidden">
+<img class="w-full h-full object-cover rounded-full" data-alt="Profile picture of member Hiram Abif" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDQWRp2HwIcR2nuSJt7WQbypO2vV1RbUdKHuMzXK5xZzGHfcgJ0xTZvd_MkF-bgH0rH0j5dpa6z_J9yGHt1IHuF5FRDuMaVOucvRsshsPU2oE8xFJEGgF4jbgVfnyzWT0_Zg5F7EsF30GRx6sE-XMf7DvdSxU2r-5ldQXsqKooxWY2ll-_Da28BOAYqn8IqB9Kz-1Qn0BVK2DqsvBrbYr73MpqsTNOVMngtoNSX0r_o4HFaDgN0owyuLdx6CgEhzPSgPoXfYOeOvOw"/>
+</div>
+<div class="absolute -bottom-2 left-1/2 -translate-x-1/2 bg-primary text-background-dark px-4 py-1 rounded-full text-xs font-black uppercase tracking-tighter">
+                            Nivel 33
+                        </div>
+</div>
+<h1 class="text-slate-100 text-3xl font-bold mb-1">Hermano Hiram Abif</h1>
+<p class="text-primary font-medium tracking-widest uppercase text-sm mb-4">Maestro Masón</p>
+<div class="w-full h-px bg-gradient-to-r from-transparent via-border-gold to-transparent mb-6"></div>
+<div class="flex flex-col gap-2 w-full text-left">
+<div class="flex justify-between items-center text-sm">
+<span class="text-slate-400">Logia Actual</span>
+<span class="text-slate-100 font-semibold">Caballero de los Andes № 33</span>
+</div>
+<div class="flex justify-between items-center text-sm">
+<span class="text-slate-400">Iniciación</span>
+<span class="text-slate-100 font-semibold">15 Mar 1998</span>
+</div>
+<div class="flex justify-between items-center text-sm">
+<span class="text-slate-400">Ubicación</span>
+<span class="text-slate-100 font-semibold">Santiago, CL</span>
+</div>
+</div>
+</div>
+<div class="bg-surface-dark border border-border-gold rounded-xl p-6 mystic-gradient">
+<h3 class="text-primary text-xs font-black uppercase tracking-widest mb-4 flex items-center gap-2">
+<span class="material-symbols-outlined text-sm">event</span> Próximas Tenidas
+                    </h3>
+<div class="space-y-4">
+<div class="flex gap-4 p-3 rounded-lg bg-background-dark/50 border-l-2 border-primary">
+<div class="flex flex-col items-center justify-center bg-primary/10 rounded px-2 py-1 min-w-[50px]">
+<span class="text-xs text-primary font-bold">OCT</span>
+<span class="text-lg text-slate-100 font-black">24</span>
+</div>
+<div>
+<h4 class="text-slate-100 text-sm font-bold leading-tight">Cámara de Maestros</h4>
+<p class="text-slate-400 text-xs">Templo Mayor - 20:00 hrs</p>
+</div>
+</div>
+<div class="flex gap-4 p-3 rounded-lg bg-background-dark/50 border-l-2 border-slate-700">
+<div class="flex flex-col items-center justify-center bg-slate-800 rounded px-2 py-1 min-w-[50px]">
+<span class="text-xs text-slate-400 font-bold">NOV</span>
+<span class="text-lg text-slate-100 font-black">07</span>
+</div>
+<div>
+<h4 class="text-slate-100 text-sm font-bold leading-tight">Tenida de Aprendices</h4>
+<p class="text-slate-400 text-xs">Templo Menor - 19:30 hrs</p>
+</div>
+</div>
+</div>
+</div>
+</aside>
+<div class="lg:col-span-8 flex flex-col gap-8">
+<section>
+<div class="flex items-center justify-between mb-6">
+<h2 class="text-slate-100 text-2xl font-extrabold flex items-center gap-3">
+<span class="material-symbols-outlined text-primary">auto_awesome</span>
+                            Misterios Develados
+                        </h2>
+<span class="text-xs font-bold text-primary uppercase tracking-widest">Progreso del Conocimiento: 82%</span>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-3 gap-4">
+<div class="bg-surface-dark border border-border-gold rounded-xl p-5 hover:border-primary/50 transition-all group">
+<div class="size-10 rounded-lg bg-primary/10 flex items-center justify-center text-primary mb-4 group-hover:scale-110 transition-transform">
+<span class="material-symbols-outlined">gavel</span>
+</div>
+<h4 class="text-slate-100 font-bold mb-1">Primer Grado</h4>
+<p class="text-slate-400 text-xs mb-3">Dominio de la piedra bruta y herramientas básicas.</p>
+<div class="flex items-center gap-2">
+<span class="text-[10px] font-black text-emerald-400 uppercase tracking-tighter">Completado</span>
+<div class="flex-1 h-1 bg-emerald-400/20 rounded-full overflow-hidden">
+<div class="h-full bg-emerald-400 w-full"></div>
+</div>
+</div>
+</div>
+<div class="bg-surface-dark border border-border-gold rounded-xl p-5 hover:border-primary/50 transition-all group">
+<div class="size-10 rounded-lg bg-primary/10 flex items-center justify-center text-primary mb-4 group-hover:scale-110 transition-transform">
+<span class="material-symbols-outlined">compass_calibration</span>
+</div>
+<h4 class="text-slate-100 font-bold mb-1">Segundo Grado</h4>
+<p class="text-slate-400 text-xs mb-3">Estudio de las artes liberales y el mundo exterior.</p>
+<div class="flex items-center gap-2">
+<span class="text-[10px] font-black text-emerald-400 uppercase tracking-tighter">Completado</span>
+<div class="flex-1 h-1 bg-emerald-400/20 rounded-full overflow-hidden">
+<div class="h-full bg-emerald-400 w-full"></div>
+</div>
+</div>
+</div>
+<div class="bg-surface-dark border border-border-gold rounded-xl p-5 border-primary/40 bg-primary/5 relative overflow-hidden group">
+<div class="absolute top-0 right-0 p-2">
+<span class="flex size-2 rounded-full bg-primary animate-pulse"></span>
+</div>
+<div class="size-10 rounded-lg bg-primary/20 flex items-center justify-center text-primary mb-4 group-hover:scale-110 transition-transform">
+<span class="material-symbols-outlined">star</span>
+</div>
+<h4 class="text-slate-100 font-bold mb-1">Tercer Grado</h4>
+<p class="text-slate-400 text-xs mb-3">La leyenda del tercer grado y la exaltación.</p>
+<div class="flex items-center gap-2">
+<span class="text-[10px] font-black text-primary uppercase tracking-tighter">En Curso</span>
+<div class="flex-1 h-1 bg-primary/20 rounded-full overflow-hidden">
+<div class="h-full bg-primary w-2/3"></div>
+</div>
+</div>
+</div>
+</div>
+</section>
+<section class="bg-surface-dark border border-border-gold rounded-xl p-8 mystic-gradient">
+<div class="flex items-center justify-between mb-8">
+<h2 class="text-slate-100 text-2xl font-extrabold flex items-center gap-3">
+<span class="material-symbols-outlined text-primary">encrypted</span>
+                            Archivos Privados
+                        </h2>
+<button class="text-xs font-bold text-slate-400 hover:text-primary transition-colors flex items-center gap-1 uppercase tracking-widest">
+                            Ver todo <span class="material-symbols-outlined text-xs">arrow_forward</span>
+</button>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-2 gap-4">
+<div class="flex items-center justify-between p-4 rounded-xl border border-border-gold bg-background-dark/30 hover:bg-background-dark transition-all cursor-pointer group">
+<div class="flex items-center gap-4">
+<div class="size-12 rounded-lg bg-slate-800 flex items-center justify-center text-primary group-hover:bg-primary group-hover:text-background-dark transition-all">
+<span class="material-symbols-outlined">description</span>
+</div>
+<div>
+<p class="text-slate-100 font-bold text-sm">Constitución de Anderson</p>
+<p class="text-slate-500 text-xs">PDF • 12.4 MB</p>
+</div>
+</div>
+<span class="material-symbols-outlined text-slate-600 group-hover:text-primary">download</span>
+</div>
+<div class="flex items-center justify-between p-4 rounded-xl border border-border-gold bg-background-dark/30 hover:bg-background-dark transition-all cursor-pointer group">
+<div class="flex items-center gap-4">
+<div class="size-12 rounded-lg bg-slate-800 flex items-center justify-center text-primary group-hover:bg-primary group-hover:text-background-dark transition-all">
+<span class="material-symbols-outlined">menu_book</span>
+</div>
+<div>
+<p class="text-slate-100 font-bold text-sm">Ritual del Tercer Grado</p>
+<p class="text-slate-500 text-xs">PDF • 4.8 MB</p>
+</div>
+</div>
+<span class="material-symbols-outlined text-slate-600 group-hover:text-primary">lock</span>
+</div>
+<div class="flex items-center justify-between p-4 rounded-xl border border-border-gold bg-background-dark/30 hover:bg-background-dark transition-all cursor-pointer group">
+<div class="flex items-center gap-4">
+<div class="size-12 rounded-lg bg-slate-800 flex items-center justify-center text-primary group-hover:bg-primary group-hover:text-background-dark transition-all">
+<span class="material-symbols-outlined">history_edu</span>
+</div>
+<div>
+<p class="text-slate-100 font-bold text-sm">Actas Última Tenida</p>
+<p class="text-slate-500 text-xs">PDF • 2.1 MB</p>
+</div>
+</div>
+<span class="material-symbols-outlined text-slate-600 group-hover:text-primary">download</span>
+</div>
+<div class="flex items-center justify-between p-4 rounded-xl border border-border-gold bg-background-dark/30 hover:bg-background-dark transition-all cursor-pointer group">
+<div class="flex items-center gap-4">
+<div class="size-12 rounded-lg bg-slate-800 flex items-center justify-center text-primary group-hover:bg-primary group-hover:text-background-dark transition-all">
+<span class="material-symbols-outlined">folder_shared</span>
+</div>
+<div>
+<p class="text-slate-100 font-bold text-sm">Biblioteca Esotérica</p>
+<p class="text-slate-500 text-xs">Carpeta Compartida</p>
+</div>
+</div>
+<span class="material-symbols-outlined text-slate-600 group-hover:text-primary">open_in_new</span>
+</div>
+</div>
+</section><section class="bg-surface-dark border border-border-gold rounded-xl p-8 mystic-gradient mt-8">
+<div class="flex items-center justify-between mb-8">
+<h2 class="text-slate-100 text-2xl font-extrabold flex items-center gap-3">
+<span class="material-symbols-outlined text-primary">auto_stories</span>
+            Biblioteca Esotérica Digital
+        </h2>
+<span class="text-[10px] font-bold text-primary/60 uppercase tracking-widest">Acceso Nivel 33</span>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+<div class="p-5 rounded-xl border border-border-gold bg-background-dark/30 hover:border-primary/50 transition-all group flex flex-col gap-4">
+<div class="flex items-start gap-4">
+<div class="size-14 rounded-lg bg-primary/10 flex items-center justify-center text-primary group-hover:scale-110 transition-transform flex-shrink-0">
+<span class="material-symbols-outlined text-3xl">menu_book</span>
+</div>
+<div>
+<h4 class="text-slate-100 font-bold mb-1">El Kybalion</h4>
+<p class="text-slate-400 text-xs leading-relaxed">Los siete principios herméticos de la verdad; quien posea el conocimiento de estos principios posee la clave mágica.</p>
+</div>
+</div>
+<button class="w-full py-2 border border-primary/20 hover:bg-primary hover:text-background-dark text-primary text-[10px] font-black uppercase tracking-widest transition-all flex items-center justify-center gap-2">
+<span class="material-symbols-outlined text-sm">visibility</span> Leer Ahora
+            </button>
+</div>
+<div class="p-5 rounded-xl border border-border-gold bg-background-dark/30 hover:border-primary/50 transition-all group flex flex-col gap-4">
+<div class="flex items-start gap-4">
+<div class="size-14 rounded-lg bg-primary/10 flex items-center justify-center text-primary group-hover:scale-110 transition-transform flex-shrink-0">
+<span class="material-symbols-outlined text-3xl">pentagon</span>
+</div>
+<div>
+<h4 class="text-slate-100 font-bold mb-1">Geometría Sagrada</h4>
+<p class="text-slate-400 text-xs leading-relaxed">Tratado sobre las proporciones divinas y la arquitectura del universo manifestada en la forma.</p>
+</div>
+</div>
+<button class="w-full py-2 border border-primary/20 hover:bg-primary hover:text-background-dark text-primary text-[10px] font-black uppercase tracking-widest transition-all flex items-center justify-center gap-2">
+<span class="material-symbols-outlined text-sm">visibility</span> Leer Ahora
+            </button>
+</div>
+<div class="p-5 rounded-xl border border-border-gold bg-background-dark/30 hover:border-primary/50 transition-all group flex flex-col gap-4">
+<div class="flex items-start gap-4">
+<div class="size-14 rounded-lg bg-primary/10 flex items-center justify-center text-primary group-hover:scale-110 transition-transform flex-shrink-0">
+<span class="material-symbols-outlined text-3xl">experiment</span>
+</div>
+<div>
+<h4 class="text-slate-100 font-bold mb-1">Alquimia Interior</h4>
+<p class="text-slate-400 text-xs leading-relaxed">La transmutación del plomo de la personalidad en el oro del espíritu a través del Gran Trabajo.</p>
+</div>
+</div>
+<button class="w-full py-2 border border-primary/20 hover:bg-primary hover:text-background-dark text-primary text-[10px] font-black uppercase tracking-widest transition-all flex items-center justify-center gap-2">
+<span class="material-symbols-outlined text-sm">visibility</span> Leer Ahora
+            </button>
+</div>
+<div class="p-5 rounded-xl border border-border-gold bg-background-dark/30 hover:border-primary/50 transition-all group flex flex-col gap-4">
+<div class="flex items-start gap-4">
+<div class="size-14 rounded-lg bg-primary/10 flex items-center justify-center text-primary group-hover:scale-110 transition-transform flex-shrink-0">
+<span class="material-symbols-outlined text-3xl">history_edu</span>
+</div>
+<div>
+<h4 class="text-slate-100 font-bold mb-1">Simbolismo Masónico</h4>
+<p class="text-slate-400 text-xs leading-relaxed">Interpretación profunda de los emblemas y alegorías que adornan nuestros templos y rituales.</p>
+</div>
+</div>
+<button class="w-full py-2 border border-primary/20 hover:bg-primary hover:text-background-dark text-primary text-[10px] font-black uppercase tracking-widest transition-all flex items-center justify-center gap-2">
+<span class="material-symbols-outlined text-sm">visibility</span> Leer Ahora
+            </button>
+</div>
+</div>
+</section>
+<div class="mt-auto pt-10">
+<div class="rounded-2xl bg-gradient-to-r from-primary/10 via-primary/5 to-transparent border border-primary/20 p-8 flex flex-col md:flex-row items-center gap-8 justify-between">
+<div>
+<h3 class="text-primary text-xl font-bold mb-2 tracking-tight">Vigilancia del Portal</h3>
+<p class="text-slate-400 text-sm max-w-md">Recuerde que el acceso a este conocimiento es restringido. Mantenga sus credenciales a salvo y su palabra en silencio.</p>
+</div>
+<button class="bg-primary text-background-dark px-8 py-3 rounded-lg font-black uppercase tracking-widest text-sm hover:bg-primary/90 transition-all flex items-center gap-2">
+<span class="material-symbols-outlined text-lg">logout</span>
+                            Cerrar Sesión
+                        </button>
+</div>
+</div>
+</div>
+</main>
+<footer class="w-full border-t border-border-gold py-10 mt-10">
+<div class="max-w-7xl mx-auto px-6 flex flex-col items-center gap-6">
+<div class="text-primary/40 size-12">
+<svg fill="none" viewbox="0 0 48 48" xmlns="http://www.w3.org/2000/svg">
+<path clip-rule="evenodd" d="M24 4L4 24L24 44L44 24L24 4Z" fill="none" stroke="currentColor" stroke-width="2"></path>
+<path d="M24 12V36M12 24H36" stroke="currentColor" stroke-width="2"></path>
+</svg>
+</div>
+<div class="text-center">
+<p class="text-slate-500 text-sm font-medium tracking-widest uppercase">Gran Logia de los Andes • MMXVIII</p>
+<p class="text-slate-600 text-xs mt-1">Ciencia, Virtud y Trabajo</p>
+</div>
+</div>
+</footer>
+</div>
+</body></html>
